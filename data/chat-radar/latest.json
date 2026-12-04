@@ -1,1791 +1,1791 @@
 {
-  "generated_at_utc": "2026-12-03T11:47:38.364810+00:00",
+  "generated_at_utc": "2026-12-04T07:26:21.161293+00:00",
   "source": "binance_spot",
   "status": "ok",
   "scanned": 99,
   "requested": 100,
   "candidates": [
     {
-      "symbol": "USDCUSDT",
+      "symbol": "ALGOUSDT",
       "score": 75,
       "state": "WATCH",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 1.00158,
-      "entry_reference": 1.00158,
-      "stop_reference": 1.0012874999999999,
-      "tp_reference": 1.002165,
-      "rsi": 57.3,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.0977,
+      "entry_reference": 0.0977,
+      "stop_reference": 0.0943,
+      "tp_reference": 0.1045,
+      "rsi": 55.6,
+      "relative_volume": 2.57,
+      "breakout": false,
+      "trend": {
+        "1h": "up",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 47457307.3673
+    },
+    {
+      "symbol": "ZAMAUSDT",
+      "score": 75,
+      "state": "WATCH",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.05323,
+      "entry_reference": 0.05323,
+      "stop_reference": 0.05242642857142857,
+      "tp_reference": 0.05483714285714286,
+      "rsi": 48.0,
+      "relative_volume": 1.9,
+      "breakout": false,
+      "trend": {
+        "1h": "up",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 5887567.01089
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "score": 65,
+      "state": "WATCH",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.01238,
+      "entry_reference": 0.01238,
+      "stop_reference": 0.01061,
+      "tp_reference": 0.015920000000000004,
+      "rsi": 66.7,
+      "relative_volume": 5.59,
+      "breakout": false,
+      "trend": {
+        "1h": "up",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 5405338.460612
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "score": 60,
+      "state": "WATCH",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.825,
+      "entry_reference": 0.825,
+      "stop_reference": 0.8079642857142858,
+      "tp_reference": 0.8590714285714283,
+      "rsi": 50.6,
+      "relative_volume": 0.91,
+      "breakout": false,
+      "trend": {
+        "1h": "up",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 25469856.185655
+    },
+    {
+      "symbol": "INITUSDT",
+      "score": 60,
+      "state": "WATCH",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.11401,
+      "entry_reference": 0.11401,
+      "stop_reference": 0.10665,
+      "tp_reference": 0.12873,
+      "rsi": 50.2,
+      "relative_volume": 0.81,
+      "breakout": false,
+      "trend": {
+        "1h": "up",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 6239868.437102
+    },
+    {
+      "symbol": "OPUSDT",
+      "score": 53,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.0724,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 48.1,
+      "relative_volume": 1.46,
+      "breakout": false,
+      "trend": {
+        "1h": "up",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 6609167.838287
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "score": 50,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 1.0017,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 50.0,
+      "relative_volume": 0.31,
+      "breakout": false,
+      "trend": {
+        "1h": "up",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 92999736.4183
+    },
+    {
+      "symbol": "INJUSDT",
+      "score": 45,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 6.206,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 50.8,
+      "relative_volume": 1.01,
+      "breakout": false,
+      "trend": {
+        "1h": "up",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 20831816.17642
+    },
+    {
+      "symbol": "ARBUSDT",
+      "score": 45,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.1182,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 43.3,
       "relative_volume": 1.55,
       "breakout": false,
       "trend": {
         "1h": "up",
         "4h": "up"
       },
-      "turnover24h_usdt": 2435563541.07127
+      "turnover24h_usdt": 12270450.13886
     },
     {
       "symbol": "SOXSBUSDT",
-      "score": 65,
-      "state": "WATCH",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 45.38,
-      "entry_reference": 45.38,
-      "stop_reference": 42.12,
-      "tp_reference": 51.90000000000001,
-      "rsi": 68.7,
-      "relative_volume": 2.34,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 10134330.4732
-    },
-    {
-      "symbol": "ATUSDT",
-      "score": 65,
-      "state": "WATCH",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.055,
-      "entry_reference": 0.055,
-      "stop_reference": 0.0509,
-      "tp_reference": 0.0632,
-      "rsi": 68.2,
-      "relative_volume": 1.59,
-      "breakout": true,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 3421292.22117
-    },
-    {
-      "symbol": "USD1USDT",
-      "score": 60,
-      "state": "WATCH",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.99991,
-      "entry_reference": 0.99991,
-      "stop_reference": 0.99935,
-      "tp_reference": 1.00103,
-      "rsi": 60.0,
-      "relative_volume": 0.67,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 209921185.34488
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "score": 60,
-      "state": "WATCH",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.0974,
-      "entry_reference": 0.0974,
-      "stop_reference": 0.0798,
-      "tp_reference": 0.1326,
-      "rsi": 64.3,
-      "relative_volume": 0.67,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 17050306.9108
-    },
-    {
-      "symbol": "XUSDUSDT",
-      "score": 60,
-      "state": "WATCH",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 1.0016,
-      "entry_reference": 1.0016,
-      "stop_reference": 1.0014,
-      "tp_reference": 1.002,
-      "rsi": 57.1,
-      "relative_volume": 0.02,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 10239295.7113
-    },
-    {
-      "symbol": "RLUSDUSDT",
-      "score": 50,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 1.0018,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 53.8,
-      "relative_volume": 0.03,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 75481090.5353
-    },
-    {
-      "symbol": "RWUSDUSDT",
-      "score": 50,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 1.0001,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 50.0,
-      "relative_volume": 1.02,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 56800863.9056
-    },
-    {
-      "symbol": "STRKUSDT",
-      "score": 50,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.03165,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 61.0,
-      "relative_volume": 0.86,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 20564740.5923785
-    },
-    {
-      "symbol": "CKBUSDT",
-      "score": 50,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.000927,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 69.3,
-      "relative_volume": 0.8,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 3388239.028334
-    },
-    {
-      "symbol": "MUBUSDT",
-      "score": 43,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 736.44,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 48.8,
-      "relative_volume": 1.47,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 18778503.87845
-    },
-    {
-      "symbol": "EURUSDT",
       "score": 40,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 1.0848,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 44.63,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 68.0,
-      "relative_volume": 0.94,
+      "rsi": 62.6,
+      "relative_volume": 0.63,
       "breakout": false,
       "trend": {
-        "1h": "down",
+        "1h": "up",
         "4h": "down"
       },
-      "turnover24h_usdt": 15760961.30774
+      "turnover24h_usdt": 16774142.2041
     },
     {
-      "symbol": "VANAUSDT",
+      "symbol": "MMTUSDT",
       "score": 40,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.687,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.1093,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 59.0,
-      "relative_volume": 3.68,
+      "rsi": 58.5,
+      "relative_volume": 0.97,
       "breakout": false,
       "trend": {
         "1h": "up",
         "4h": "down"
       },
-      "turnover24h_usdt": 6469575.26824
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "score": 35,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 3721.04,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 83.6,
-      "relative_volume": 0.74,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 20139667.247801
-    },
-    {
-      "symbol": "PAXGUSDT",
-      "score": 35,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 3724.0,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 86.2,
-      "relative_volume": 1.13,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 18915396.889671
-    },
-    {
-      "symbol": "SNXXBUSDT",
-      "score": 28,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 2.18,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 46.5,
-      "relative_volume": 1.2,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 6634307.5251
+      "turnover24h_usdt": 4364432.44229
     },
     {
       "symbol": "NEARUSDT",
-      "score": 25,
+      "score": 35,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 3.128,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 3.307,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 50.0,
-      "relative_volume": 0.69,
+      "rsi": 41.0,
+      "relative_volume": 2.19,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "up"
       },
-      "turnover24h_usdt": 168581597.1744
-    },
-    {
-      "symbol": "SOXLBUSDT",
-      "score": 25,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 41.59,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 31.8,
-      "relative_volume": 2.61,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 52430262.36214
-    },
-    {
-      "symbol": "GOOGLBUSDT",
-      "score": 25,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 287.69,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 26.5,
-      "relative_volume": 1.97,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 9356334.01589
-    },
-    {
-      "symbol": "NIGHTUSDT",
-      "score": 25,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.04579,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 53.2,
-      "relative_volume": 0.3,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 5885436.10208
-    },
-    {
-      "symbol": "XPLUSDT",
-      "score": 25,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.04597,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 61.2,
-      "relative_volume": 0.82,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 4718748.643528
-    },
-    {
-      "symbol": "FFUSDT",
-      "score": 25,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.08626,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 73.7,
-      "relative_volume": 0.45,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 3499177.117067
+      "turnover24h_usdt": 264574013.6411
     },
     {
       "symbol": "UUSDT",
-      "score": 20,
+      "score": 35,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 1.0001,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 1.0,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
       "rsi": 33.3,
-      "relative_volume": 0.24,
+      "relative_volume": 28.29,
       "breakout": false,
       "trend": {
         "1h": "up",
         "4h": "up"
       },
-      "turnover24h_usdt": 41729507.5273
+      "turnover24h_usdt": 73566818.5756
     },
     {
-      "symbol": "FDUSDUSDT",
-      "score": 20,
+      "symbol": "BFUSDUSDT",
+      "score": 35,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.9949,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.9999,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 36.8,
-      "relative_volume": 0.19,
+      "rsi": 50.0,
+      "relative_volume": 0.1,
       "breakout": false,
       "trend": {
         "1h": "up",
         "4h": "up"
       },
-      "turnover24h_usdt": 40533321.9353
+      "turnover24h_usdt": 13740607.4727
     },
     {
-      "symbol": "MARSCOINUSDT",
-      "score": 20,
+      "symbol": "ZECUSDT",
+      "score": 30,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.0388,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 905.92,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 36.5,
-      "relative_volume": 0.59,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 21184132.88243
-    },
-    {
-      "symbol": "ANTBUSDT",
-      "score": 20,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 114.89,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 37.1,
-      "relative_volume": 0.76,
+      "rsi": 42.8,
+      "relative_volume": 0.95,
       "breakout": false,
       "trend": {
         "1h": "up",
         "4h": "up"
       },
-      "turnover24h_usdt": 20151543.74103
+      "turnover24h_usdt": 558680486.8264
     },
     {
-      "symbol": "SNDKBUSDT",
-      "score": 20,
+      "symbol": "USDCUSDT",
+      "score": 28,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 91.37,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 1.00157,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
       "rsi": 45.8,
-      "relative_volume": 0.74,
+      "relative_volume": 1.43,
       "breakout": false,
       "trend": {
         "1h": "up",
         "4h": "up"
       },
-      "turnover24h_usdt": 12070472.5952
+      "turnover24h_usdt": 3061412477.18834
     },
     {
-      "symbol": "KORUBUSDT",
-      "score": 20,
+      "symbol": "NBISBUSDT",
+      "score": 28,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 8.28,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 106.88,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 37.5,
-      "relative_volume": 0.55,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 11214587.9172
-    },
-    {
-      "symbol": "SKHYBUSDT",
-      "score": 20,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 135.58,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 47.1,
-      "relative_volume": 0.83,
-      "breakout": false,
-      "trend": {
-        "1h": "up",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 7307172.57944
-    },
-    {
-      "symbol": "DOGSUSDT",
-      "score": 20,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 2.444e-05,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 47.9,
-      "relative_volume": 0.18,
+      "rsi": 34.9,
+      "relative_volume": 1.19,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "up"
       },
-      "turnover24h_usdt": 6575847.0702991
+      "turnover24h_usdt": 6471382.40725
     },
     {
-      "symbol": "UNIUSDT",
-      "score": 18,
+      "symbol": "HYPEUSDT",
+      "score": 25,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 4.397,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 63.11,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 34.7,
-      "relative_volume": 1.26,
+      "rsi": 41.6,
+      "relative_volume": 1.58,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 40312546.6494
+      "turnover24h_usdt": 136882900.27902
     },
     {
-      "symbol": "SPCXBUSDT",
-      "score": 18,
+      "symbol": "NVDABUSDT",
+      "score": 25,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 138.33,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 143.86,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 25.1,
-      "relative_volume": 1.16,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 17314420.77342
-    },
-    {
-      "symbol": "INTCBUSDT",
-      "score": 18,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 60.03,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 30.8,
-      "relative_volume": 1.4,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 4752529.87919
-    },
-    {
-      "symbol": "CRCLBUSDT",
-      "score": 15,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 44.16,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 9.5,
-      "relative_volume": 2.15,
+      "rsi": 31.7,
+      "relative_volume": 1.81,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 18335560.9871
+      "turnover24h_usdt": 62859504.92392
     },
     {
-      "symbol": "ZROUSDT",
-      "score": 15,
+      "symbol": "PAXGUSDT",
+      "score": 25,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.922,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 3625.97,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 44.0,
+      "rsi": 14.9,
+      "relative_volume": 2.11,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 28506152.911007
+    },
+    {
+      "symbol": "WLDUSDT",
+      "score": 25,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.2294,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 39.1,
       "relative_volume": 1.5,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 12091619.32282
+      "turnover24h_usdt": 22800000.97774
     },
     {
-      "symbol": "PARTIUSDT",
-      "score": 15,
+      "symbol": "GOOGLBUSDT",
+      "score": 25,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.0302,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 285.34,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 59.7,
-      "relative_volume": 0.25,
+      "rsi": 39.1,
+      "relative_volume": 5.3,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 10048084.76663
+      "turnover24h_usdt": 15535838.50095
     },
     {
-      "symbol": "COINBUSDT",
-      "score": 15,
+      "symbol": "XPLUSDT",
+      "score": 25,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 93.02,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.04539,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 4.0,
-      "relative_volume": 1.7,
+      "rsi": 42.6,
+      "relative_volume": 4.03,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 3345295.27183
-    },
-    {
-      "symbol": "BTCUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 52933.21,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 19.5,
-      "relative_volume": 0.87,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 3651886202.013562
-    },
-    {
-      "symbol": "ETHUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 1528.45,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 17.1,
-      "relative_volume": 1.11,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 982760795.889146
-    },
-    {
-      "symbol": "SOLUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 64.57,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 23.9,
-      "relative_volume": 0.83,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 330794453.33313
-    },
-    {
-      "symbol": "BNBUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 513.75,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 17.9,
-      "relative_volume": 0.55,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 121632551.82889
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 3.19e-06,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 34.8,
-      "relative_volume": 0.57,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 47602167.07897958
-    },
-    {
-      "symbol": "ADAUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.1365,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 30.6,
-      "relative_volume": 0.66,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 28756618.04433
-    },
-    {
-      "symbol": "TAOUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 168.5,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 37.2,
-      "relative_volume": 0.7,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 26156683.00446
-    },
-    {
-      "symbol": "LINKUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 8.363,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 29.6,
-      "relative_volume": 0.92,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 25580664.60377
-    },
-    {
-      "symbol": "WBTCUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 53015.34,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 19.8,
-      "relative_volume": 0.48,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 22266702.7887542
-    },
-    {
-      "symbol": "MSTRBUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 71.41,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 22.6,
-      "relative_volume": 0.76,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 22885684.31951
-    },
-    {
-      "symbol": "MEMEUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.000485,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 43.9,
-      "relative_volume": 0.35,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 25185675.57089
-    },
-    {
-      "symbol": "LTCUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 39.5,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 27.4,
-      "relative_volume": 0.76,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 19195575.7658
-    },
-    {
-      "symbol": "GRAMUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.883,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 24.5,
-      "relative_volume": 0.4,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 14637330.69671
-    },
-    {
-      "symbol": "WLDUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.2265,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 37.3,
-      "relative_volume": 0.39,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 14293593.64846
-    },
-    {
-      "symbol": "TRUMPUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.763,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 36.2,
-      "relative_volume": 0.35,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 14258727.179437
-    },
-    {
-      "symbol": "AVAXUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 5.99,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 28.4,
-      "relative_volume": 0.62,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 13177864.71291
-    },
-    {
-      "symbol": "WLFIUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.0119,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 33.3,
-      "relative_volume": 0.61,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 12315125.56833
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 88.06,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 26.9,
-      "relative_volume": 0.45,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 11797554.5456
-    },
-    {
-      "symbol": "SAHARAUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.00444,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 35.6,
-      "relative_volume": 0.49,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 11052646.72336
-    },
-    {
-      "symbol": "FILUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.4733,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 29.3,
-      "relative_volume": 0.32,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 10768484.683709
-    },
-    {
-      "symbol": "QQQBUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 661.42,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 26.5,
-      "relative_volume": 0.28,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 9968228.91296
+      "turnover24h_usdt": 9954003.01222
     },
     {
       "symbol": "TIAUSDT",
-      "score": 10,
+      "score": 25,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.3006,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.2958,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 27.8,
-      "relative_volume": 0.28,
+      "rsi": 38.8,
+      "relative_volume": 1.86,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 7099216.594825
+      "turnover24h_usdt": 8094673.948025
     },
     {
-      "symbol": "ARBUSDT",
-      "score": 10,
+      "symbol": "ICPUSDT",
+      "score": 25,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.1115,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 1.851,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 29.3,
-      "relative_volume": 0.47,
+      "rsi": 43.3,
+      "relative_volume": 1.95,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 6367198.74102
-    },
-    {
-      "symbol": "MMTUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.1047,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 25.2,
-      "relative_volume": 0.33,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 5544014.8171
-    },
-    {
-      "symbol": "EULUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.813,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 12.8,
-      "relative_volume": 0.49,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 4694937.51306
-    },
-    {
-      "symbol": "NBISBUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 101.25,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 31.7,
-      "relative_volume": 0.37,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "up"
-      },
-      "turnover24h_usdt": 4018346.9946
+      "turnover24h_usdt": 7816123.32966
     },
     {
       "symbol": "PENGUUSDT",
-      "score": 10,
+      "score": 25,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.004038,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.003927,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 21.0,
-      "relative_volume": 0.84,
+      "rsi": 42.2,
+      "relative_volume": 1.56,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 3860431.346152
+      "turnover24h_usdt": 6816420.73385
     },
     {
-      "symbol": "EIGENUSDT",
-      "score": 10,
+      "symbol": "PARTIUSDT",
+      "score": 25,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.0941,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.029,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 32.2,
-      "relative_volume": 0.52,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 3824959.15128
-    },
-    {
-      "symbol": "SENTUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.02435,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 37.3,
-      "relative_volume": 0.35,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 3645190.80945
-    },
-    {
-      "symbol": "PNUTUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.0272,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 34.8,
-      "relative_volume": 0.68,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 3609381.72658
-    },
-    {
-      "symbol": "APTUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.3587,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 33.7,
-      "relative_volume": 0.43,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 3413178.904605
-    },
-    {
-      "symbol": "MUBARAKUSDT",
-      "score": 10,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.02221,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 38.2,
-      "relative_volume": 0.7,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 3307532.07632
-    },
-    {
-      "symbol": "ZECUSDT",
-      "score": 8,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 705.79,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 37.7,
-      "relative_volume": 1.41,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 205214178.10038
-    },
-    {
-      "symbol": "XRPUSDT",
-      "score": 8,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.8733,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 23.3,
-      "relative_volume": 1.3,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 148816690.47864
-    },
-    {
-      "symbol": "NVDABUSDT",
-      "score": 8,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 147.76,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 15.1,
-      "relative_volume": 1.48,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 33550226.2925
-    },
-    {
-      "symbol": "XLMUSDT",
-      "score": 8,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.1125,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 28.9,
-      "relative_volume": 1.34,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 11208084.982
-    },
-    {
-      "symbol": "DASHUSDT",
-      "score": 8,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 31.09,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 8.6,
-      "relative_volume": 1.47,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 6217539.79117
-    },
-    {
-      "symbol": "DOTUSDT",
-      "score": 8,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.605,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 20.6,
-      "relative_volume": 1.3,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 5404650.61771
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 59.73,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 30.1,
-      "relative_volume": 0.93,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 65573021.38
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.05414,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 26.0,
-      "relative_volume": 0.79,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 40004168.01198
-    },
-    {
-      "symbol": "ENAUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.0956,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 30.3,
-      "relative_volume": 0.51,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 31563773.281413
-    },
-    {
-      "symbol": "SUIUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.6114,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 26.1,
+      "rsi": 56.8,
       "relative_volume": 0.96,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 29068790.96485
+      "turnover24h_usdt": 5408894.91636
     },
     {
-      "symbol": "ASTERUSDT",
-      "score": 0,
+      "symbol": "GRAMUSDT",
+      "score": 23,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.3936,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.842,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 40.0,
-      "relative_volume": 0.6,
+      "rsi": 50.0,
+      "relative_volume": 1.44,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 25730360.280991
+      "turnover24h_usdt": 14536543.15587
     },
     {
-      "symbol": "TRXUSDT",
-      "score": 0,
+      "symbol": "STRKUSDT",
+      "score": 20,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.2857,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.03128,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 17.2,
-      "relative_volume": 0.89,
+      "rsi": 32.0,
+      "relative_volume": 1.12,
       "breakout": false,
       "trend": {
         "1h": "down",
-        "4h": "down"
+        "4h": "up"
       },
-      "turnover24h_usdt": 23717789.36898
+      "turnover24h_usdt": 76880695.7231045
     },
     {
-      "symbol": "PUMPUSDT",
-      "score": 0,
+      "symbol": "ADAUSDT",
+      "score": 20,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.002592,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 39.5,
-      "relative_volume": 0.58,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 11273029.934875
-    },
-    {
-      "symbol": "APEUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.0519,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.1396,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
       "rsi": 41.8,
-      "relative_volume": 0.56,
+      "relative_volume": 1.0,
+      "breakout": false,
+      "trend": {
+        "1h": "up",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 43441255.04965
+    },
+    {
+      "symbol": "ANTBUSDT",
+      "score": 20,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 117.31,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 44.3,
+      "relative_volume": 0.98,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 26372158.1373
+    },
+    {
+      "symbol": "MUBUSDT",
+      "score": 20,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 724.5,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 38.7,
+      "relative_volume": 0.83,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 18820359.2534
+    },
+    {
+      "symbol": "SNDKBUSDT",
+      "score": 20,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 95.82,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 38.6,
+      "relative_volume": 0.83,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 16787049.379
+    },
+    {
+      "symbol": "FILUSDT",
+      "score": 20,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.4937,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 42.1,
+      "relative_volume": 1.1,
+      "breakout": false,
+      "trend": {
+        "1h": "up",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 11695119.292509
+    },
+    {
+      "symbol": "SNXXBUSDT",
+      "score": 20,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 2.35,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 37.0,
+      "relative_volume": 0.85,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 8797781.1989
+    },
+    {
+      "symbol": "JUPUSDT",
+      "score": 20,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.2316,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 43.3,
+      "relative_volume": 0.19,
+      "breakout": false,
+      "trend": {
+        "1h": "up",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 4968754.92869
+    },
+    {
+      "symbol": "SUIUSDT",
+      "score": 18,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.6412,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 38.7,
+      "relative_volume": 1.18,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 9516933.336036
+      "turnover24h_usdt": 58349540.88907
     },
     {
-      "symbol": "INJUSDT",
-      "score": 0,
+      "symbol": "ENAUSDT",
+      "score": 18,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 5.811,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.0983,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 29.9,
-      "relative_volume": 0.7,
+      "rsi": 38.2,
+      "relative_volume": 1.23,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 9503451.8347
+      "turnover24h_usdt": 55365262.903427
     },
     {
-      "symbol": "HBARUSDT",
-      "score": 0,
+      "symbol": "XAUTUSDT",
+      "score": 18,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.04808,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 3626.24,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 36.2,
-      "relative_volume": 0.68,
+      "rsi": 16.2,
+      "relative_volume": 1.25,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 34017574.779747
+    },
+    {
+      "symbol": "INTCBUSDT",
+      "score": 18,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 59.73,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 38.5,
+      "relative_volume": 1.19,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 8158352.17131
+      "turnover24h_usdt": 6158907.88983
     },
     {
-      "symbol": "FETUSDT",
-      "score": 0,
+      "symbol": "BTCUSDT",
+      "score": 15,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.1141,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 51068.86,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 39.1,
-      "relative_volume": 0.52,
+      "rsi": 35.9,
+      "relative_volume": 2.04,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 7271520.97523
+      "turnover24h_usdt": 6981848631.755916
     },
     {
-      "symbol": "QNTUSDT",
-      "score": 0,
+      "symbol": "USD1USDT",
+      "score": 15,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 133.97,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.9998,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 30.2,
-      "relative_volume": 0.43,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 7086615.83505
-    },
-    {
-      "symbol": "牛来USDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.04005,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 29.9,
-      "relative_volume": 0.29,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 6708618.82322
-    },
-    {
-      "symbol": "BCHUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 196.2,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 29.2,
-      "relative_volume": 0.6,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 6348258.7644
-    },
-    {
-      "symbol": "AEROUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.3519,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 47.0,
-      "relative_volume": 0.47,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 6030319.09205
-    },
-    {
-      "symbol": "ONDOUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.2587,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 31.0,
-      "relative_volume": 1.01,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 5917139.23033
-    },
-    {
-      "symbol": "ICPUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 1.834,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 27.9,
-      "relative_volume": 0.69,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 5703405.32665
-    },
-    {
-      "symbol": "ANIMEUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.002075,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 31.4,
-      "relative_volume": 0.58,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 4156453.5373615
-    },
-    {
-      "symbol": "PENDLEUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 1.105,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 27.7,
-      "relative_volume": 0.65,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 4063679.7145
-    },
-    {
-      "symbol": "CRVUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.1577,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 34.4,
-      "relative_volume": 0.46,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 3738985.97333
-    },
-    {
-      "symbol": "OPUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.0698,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 37.1,
-      "relative_volume": 0.66,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 3568793.814565
-    },
-    {
-      "symbol": "RAREUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.01004,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 30.9,
-      "relative_volume": 0.31,
-      "breakout": false,
-      "trend": {
-        "1h": "down",
-        "4h": "down"
-      },
-      "turnover24h_usdt": 3553789.121223
-    },
-    {
-      "symbol": "RENDERUSDT",
-      "score": 0,
-      "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 1.207,
-      "entry_reference": null,
-      "stop_reference": null,
-      "tp_reference": null,
-      "rsi": 34.4,
+      "rsi": 50.0,
       "relative_volume": 1.0,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 3479184.03885
+      "turnover24h_usdt": 340137393.27818
     },
     {
-      "symbol": "REUSDT",
-      "score": 0,
+      "symbol": "BNBUSDT",
+      "score": 15,
       "state": "AVOID",
-      "closed_15m_utc": "2026-12-03T11:45:00+00:00",
-      "price_at_close": 0.1828,
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 505.2,
       "entry_reference": null,
       "stop_reference": null,
       "tp_reference": null,
-      "rsi": 22.8,
-      "relative_volume": 0.22,
+      "rsi": 35.7,
+      "relative_volume": 2.71,
       "breakout": false,
       "trend": {
         "1h": "down",
         "4h": "down"
       },
-      "turnover24h_usdt": 3221786.82569
+      "turnover24h_usdt": 221356261.71672
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 3.27e-06,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 43.3,
+      "relative_volume": 1.76,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 83456048.70637095
+    },
+    {
+      "symbol": "LINKUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 8.494,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 39.7,
+      "relative_volume": 1.54,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 41286995.8044
+    },
+    {
+      "symbol": "LTCUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 39.44,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 37.4,
+      "relative_volume": 2.9,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 33746855.90256
+    },
+    {
+      "symbol": "MSTRBUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 69.83,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 39.8,
+      "relative_volume": 1.6,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 35186910.23004
+    },
+    {
+      "symbol": "TAOUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 170.0,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 35.4,
+      "relative_volume": 1.57,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 34343130.213
+    },
+    {
+      "symbol": "ASTERUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.3977,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 45.8,
+      "relative_volume": 1.7,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 28641898.835521
+    },
+    {
+      "symbol": "WBTCUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 51228.67,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 35.9,
+      "relative_volume": 2.69,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 30806228.4955564
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 6.095,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 35.8,
+      "relative_volume": 1.72,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 25989175.17731
+    },
+    {
+      "symbol": "EURUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 1.082,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 30.6,
+      "relative_volume": 3.95,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 23790741.17918
+    },
+    {
+      "symbol": "KORUBUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 7.2,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 28.3,
+      "relative_volume": 3.93,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 20445005.7434
+    },
+    {
+      "symbol": "BCHUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 200.5,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 36.8,
+      "relative_volume": 5.56,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 14475222.1809
+    },
+    {
+      "symbol": "DOTUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.613,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 33.3,
+      "relative_volume": 4.3,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 12623366.16891
+    },
+    {
+      "symbol": "DASHUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 31.47,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 39.5,
+      "relative_volume": 1.59,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 10956008.41742
+    },
+    {
+      "symbol": "JSTUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.14806,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 59.4,
+      "relative_volume": 0.71,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 6644979.118491
+    },
+    {
+      "symbol": "CAKEUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 1.415,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 37.9,
+      "relative_volume": 5.73,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 5301402.29002
+    },
+    {
+      "symbol": "VANAUSDT",
+      "score": 15,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.592,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 13.3,
+      "relative_volume": 2.98,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 4396678.23074
+    },
+    {
+      "symbol": "SOLUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 67.5,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 37.7,
+      "relative_volume": 0.66,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 609543041.20315
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.05578,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 41.5,
+      "relative_volume": 1.14,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 80708823.6022
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 40.66,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 37.3,
+      "relative_volume": 0.68,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 71139233.02282
+    },
+    {
+      "symbol": "FDUSDUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.9942,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 47.8,
+      "relative_volume": 0.62,
+      "breakout": false,
+      "trend": {
+        "1h": "up",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 35723995.6038
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.002584,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 43.4,
+      "relative_volume": 1.01,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 17200976.593275
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 89.32,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 34.5,
+      "relative_volume": 0.97,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 16678376.71647
+    },
+    {
+      "symbol": "FETUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.117,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 42.3,
+      "relative_volume": 0.99,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 12973464.40556
+    },
+    {
+      "symbol": "CKBUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.000875,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 35.9,
+      "relative_volume": 0.66,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 11679510.032328
+    },
+    {
+      "symbol": "ZROUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.886,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 41.8,
+      "relative_volume": 0.78,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 11182713.38458
+    },
+    {
+      "symbol": "SKHYBUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 131.3,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 38.3,
+      "relative_volume": 1.13,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "up"
+      },
+      "turnover24h_usdt": 10005569.99645
+    },
+    {
+      "symbol": "MARSCOINUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.0364,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 41.7,
+      "relative_volume": 1.02,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 9845214.2995
+    },
+    {
+      "symbol": "QQQBUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 658.56,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 40.5,
+      "relative_volume": 1.14,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 9622600.44757
+    },
+    {
+      "symbol": "NIGHTUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.0491,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 41.2,
+      "relative_volume": 0.86,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 7479358.87323
+    },
+    {
+      "symbol": "ZKUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.00555,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 23.5,
+      "relative_volume": 0.54,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 6917724.704469
+    },
+    {
+      "symbol": "PENDLEUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 1.12,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 36.6,
+      "relative_volume": 0.24,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 5953347.2534
+    },
+    {
+      "symbol": "APTUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.3726,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 40.2,
+      "relative_volume": 0.63,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 5899086.856888
+    },
+    {
+      "symbol": "TQQQBUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 50.21,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 41.8,
+      "relative_volume": 0.64,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 4817401.8019
+    },
+    {
+      "symbol": "ETHFIUSDT",
+      "score": 10,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.425,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 45.4,
+      "relative_volume": 0.96,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 4792140.80078
+    },
+    {
+      "symbol": "ETHUSDT",
+      "score": 8,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 1550.9,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 30.2,
+      "relative_volume": 1.31,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 1718373832.843873
+    },
+    {
+      "symbol": "XRPUSDT",
+      "score": 8,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.8366,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 36.0,
+      "relative_volume": 1.26,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 347471376.0242
+    },
+    {
+      "symbol": "UNIUSDT",
+      "score": 8,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 4.329,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 32.3,
+      "relative_volume": 1.16,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 60579271.42987
+    },
+    {
+      "symbol": "XLMUSDT",
+      "score": 8,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.1131,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 33.8,
+      "relative_volume": 1.2,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 18882353.5424
+    },
+    {
+      "symbol": "QNTUSDT",
+      "score": 8,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 132.98,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 34.8,
+      "relative_volume": 1.46,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 10622549.1475
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "score": 8,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.000386,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 23.1,
+      "relative_volume": 1.46,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 8329203.659052
+    },
+    {
+      "symbol": "POLUSDT",
+      "score": 8,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.06777,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 38.1,
+      "relative_volume": 1.48,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 7304051.777483
+    },
+    {
+      "symbol": "AEROUSDT",
+      "score": 8,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.3593,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 33.3,
+      "relative_volume": 1.27,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 6657738.95364
+    },
+    {
+      "symbol": "EIGENUSDT",
+      "score": 8,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.0873,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 45.3,
+      "relative_volume": 1.28,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 6263579.702335
+    },
+    {
+      "symbol": "SKYUSDT",
+      "score": 8,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.04689,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 39.7,
+      "relative_volume": 1.16,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 4513440.42269
+    },
+    {
+      "symbol": "RWUSDUSDT",
+      "score": 0,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 1.0,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 33.3,
+      "relative_volume": 0.54,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 133663668.8808
+    },
+    {
+      "symbol": "TRXUSDT",
+      "score": 0,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.2802,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 37.5,
+      "relative_volume": 0.47,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 46561734.60237
+    },
+    {
+      "symbol": "CRCLBUSDT",
+      "score": 0,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 44.54,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 37.6,
+      "relative_volume": 0.87,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 24839756.9335
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "score": 0,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.0104,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 25.0,
+      "relative_volume": 0.63,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 19541831.07597
+    },
+    {
+      "symbol": "HBARUSDT",
+      "score": 0,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.04934,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 38.5,
+      "relative_volume": 1.02,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 18063553.24816
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "score": 0,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 135.31,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 36.0,
+      "relative_volume": 1.03,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 17906802.83182
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "score": 0,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.2604,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 36.4,
+      "relative_volume": 0.86,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 10434903.30804
+    },
+    {
+      "symbol": "RENDERUSDT",
+      "score": 0,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 1.217,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 45.1,
+      "relative_volume": 0.56,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 8059704.77753
+    },
+    {
+      "symbol": "WBETHUSDT",
+      "score": 0,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 1723.58,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 30.8,
+      "relative_volume": 1.1,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 7100650.492549
+    },
+    {
+      "symbol": "牛来USDT",
+      "score": 0,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.03823,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 37.7,
+      "relative_volume": 0.43,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 6672655.33618
+    },
+    {
+      "symbol": "CRVUSDT",
+      "score": 0,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 0.1564,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 32.8,
+      "relative_volume": 0.34,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 5300089.16578
+    },
+    {
+      "symbol": "BNCBUSDT",
+      "score": 0,
+      "state": "AVOID",
+      "closed_15m_utc": "2026-12-04T07:15:00+00:00",
+      "price_at_close": 2.69,
+      "entry_reference": null,
+      "stop_reference": null,
+      "tp_reference": null,
+      "rsi": 40.9,
+      "relative_volume": 0.45,
+      "breakout": false,
+      "trend": {
+        "1h": "down",
+        "4h": "down"
+      },
+      "turnover24h_usdt": 4819515.705
     }
   ],
   "errors": [
