@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-04T16:23:38.366118+00:00
+Updated UTC: 2026-12-04T23:30:20.671521+00:00
 Status: ok | Source: binance_spot | analyzed: 99/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| XAUTUSDT | 70 | WATCH | 3737.83 | 3618.9 | 3975.69 | 79.0 | 0.51 |
-| SNDKBUSDT | 68 | WATCH | 102.67 | 95.68 | 116.65 | 66.1 | 1.31 |
-| DODOUSDT | 68 | WATCH | 0.03943 | 0.03906 | 0.04017 | 68.6 | 1.16 |
-| MMTUSDT | 65 | WATCH | 0.1183 | 0.1078 | 0.1393 | 64.6 | 1.86 |
-| CKBUSDT | 65 | WATCH | 0.000952 | 0.000906 | 0.001044 | 51.0 | 2.17 |
-| SNXXBUSDT | 60 | WATCH | 2.7 | 2.34 | 3.42 | 66.3 | 0.57 |
-| EURUSDT | 58 | WATCH | 1.0846 | 1.0807 | 1.0924 | 62.2 | 1.49 |
-| ACTUSDT | 53 | AVOID | - | - | - | 46.7 | 1.34 |
-| USD1USDT | 50 | AVOID | - | - | - | 58.9 | 0.45 |
-| RWUSDUSDT | 50 | AVOID | - | - | - | 50.0 | 0.42 |
-| SOXSBUSDT | 50 | AVOID | - | - | - | 64.7 | 1.14 |
-| ANTBUSDT | 45 | AVOID | - | - | - | 52.5 | 0.69 |
-| PAXGUSDT | 45 | AVOID | - | - | - | 77.6 | 0.75 |
-| PARTIUSDT | 43 | AVOID | - | - | - | 40.7 | 1.47 |
-| FDUSDUSDT | 40 | AVOID | - | - | - | 53.8 | 0.93 |
-| BFUSDUSDT | 35 | AVOID | - | - | - | 62.5 | 0.03 |
-| ARBUSDT | 30 | AVOID | - | - | - | 39.8 | 1.05 |
-| INITUSDT | 30 | AVOID | - | - | - | 47.4 | 0.44 |
-| BIGTIMEUSDT | 28 | AVOID | - | - | - | 39.1 | 1.16 |
-| KORUBUSDT | 25 | AVOID | - | - | - | 55.6 | 0.54 |
+| ANTBUSDT | 60 | WATCH | 125.7 | 119.01 | 139.08 | 69.3 | 0.86 |
+| SOXSBUSDT | 53 | AVOID | - | - | - | 89.4 | 1.48 |
+| ALGOUSDT | 50 | AVOID | - | - | - | 61.9 | 3.84 |
+| RWUSDUSDT | 40 | AVOID | - | - | - | 50.0 | 1.93 |
+| PAXGUSDT | 35 | AVOID | - | - | - | 42.1 | 4.37 |
+| CKBUSDT | 35 | AVOID | - | - | - | 51.5 | 0.82 |
+| ZECUSDT | 25 | AVOID | - | - | - | 42.6 | 1.71 |
+| USDCUSDT | 25 | AVOID | - | - | - | 46.5 | 1.63 |
+| RLUSDUSDT | 25 | AVOID | - | - | - | 42.9 | 20.41 |
+| UUSDT | 25 | AVOID | - | - | - | 50.0 | 1.14 |
+| FDUSDUSDT | 25 | AVOID | - | - | - | 24.6 | 2.22 |
+| STRKUSDT | 25 | AVOID | - | - | - | 44.5 | 1.71 |
+| BFUSDUSDT | 25 | AVOID | - | - | - | 33.3 | 1.93 |
+| BIGTIMEUSDT | 25 | AVOID | - | - | - | 26.3 | 1.65 |
+| XUSDUSDT | 25 | AVOID | - | - | - | 50.0 | 0.35 |
+| XAUTUSDT | 20 | AVOID | - | - | - | 36.4 | 0.94 |
+| USD1USDT | 18 | AVOID | - | - | - | 37.6 | 1.22 |
+| SNDKBUSDT | 18 | AVOID | - | - | - | 14.9 | 1.28 |
+| ARBUSDT | 18 | AVOID | - | - | - | 19.9 | 1.18 |
+| SKHYBUSDT | 18 | AVOID | - | - | - | 13.5 | 1.16 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
