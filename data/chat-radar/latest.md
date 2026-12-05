@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-05T04:42:52.300424+00:00
+Updated UTC: 2026-12-05T13:52:41.586207+00:00
 Status: ok | Source: binance_spot | analyzed: 99/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| RLUSDUSDT | 60 | WATCH | 1.0017 | 1.0009 | 1.0033 | 66.7 | 0.01 |
-| UUSDT | 60 | WATCH | 1.0003 | 0.9999 | 1.0011 | 54.5 | 0.23 |
-| RWUSDUSDT | 60 | WATCH | 1.0001 | 0.9999 | 1.0005 | 50.0 | 0.8 |
-| ALGOUSDT | 60 | WATCH | 0.104 | 0.0911 | 0.1298 | 61.1 | 0.35 |
-| ACTUSDT | 60 | WATCH | 0.00843 | 0.00677 | 0.01175 | 65.2 | 0.58 |
-| SUIUSDT | 50 | AVOID | - | - | - | 60.4 | 0.55 |
-| TAOUSDT | 50 | AVOID | - | - | - | 63.5 | 0.83 |
-| ANTBUSDT | 50 | AVOID | - | - | - | 55.5 | 0.15 |
-| GRAMUSDT | 50 | AVOID | - | - | - | 64.0 | 0.45 |
-| TRUMPUSDT | 50 | AVOID | - | - | - | 69.7 | 0.53 |
-| FILUSDT | 50 | AVOID | - | - | - | 68.3 | 0.21 |
-| SNDKBUSDT | 50 | AVOID | - | - | - | 69.1 | 0.22 |
-| APTUSDT | 50 | AVOID | - | - | - | 66.5 | 0.74 |
-| OPUSDT | 50 | AVOID | - | - | - | 65.0 | 0.92 |
-| PENDLEUSDT | 50 | AVOID | - | - | - | 62.0 | 0.47 |
-| USDCUSDT | 45 | AVOID | - | - | - | 76.2 | 0.5 |
-| USD1USDT | 45 | AVOID | - | - | - | 66.1 | 0.89 |
-| STRKUSDT | 45 | AVOID | - | - | - | 71.1 | 1.08 |
-| CKBUSDT | 45 | AVOID | - | - | - | 78.2 | 0.57 |
-| FDUSDUSDT | 40 | AVOID | - | - | - | 61.9 | 0.86 |
+| STRKUSDT | 100 | ENTRY_CANDIDATE | 0.04128 | 0.03775 | 0.04834 | 57.3 | 2.19 |
+| CKBUSDT | 75 | WATCH | 0.001113 | 0.001028 | 0.001283 | 55.9 | 4.0 |
+| SNDKBUSDT | 68 | WATCH | 101.9 | 99.94 | 105.82 | 56.5 | 1.29 |
+| SOXSBUSDT | 60 | WATCH | 47.82 | 46.4 | 50.66 | 69.3 | 0.58 |
+| SNXXBUSDT | 60 | WATCH | 2.67 | 2.57 | 2.87 | 56.5 | 0.35 |
+| 币安人生USDT | 60 | WATCH | 0.4867 | 0.4643 | 0.5315 | 57.5 | 1.01 |
+| UUSDT | 50 | AVOID | - | - | - | 60.0 | 0.66 |
+| BFUSDUSDT | 50 | AVOID | - | - | - | 53.3 | 0.48 |
+| ANTBUSDT | 45 | AVOID | - | - | - | 75.6 | 0.1 |
+| RWUSDUSDT | 43 | AVOID | - | - | - | 100 | 1.25 |
+| GRAMUSDT | 40 | AVOID | - | - | - | 54.1 | 2.92 |
+| EULUSDT | 40 | AVOID | - | - | - | 52.6 | 0.8 |
+| PAXGUSDT | 38 | AVOID | - | - | - | 30.3 | 1.38 |
+| ALGOUSDT | 35 | AVOID | - | - | - | 50.3 | 0.6 |
+| MEMEUSDT | 35 | AVOID | - | - | - | 49.8 | 0.84 |
+| ASTERUSDT | 33 | AVOID | - | - | - | 46.4 | 1.23 |
+| XAUTUSDT | 30 | AVOID | - | - | - | 30.7 | 0.77 |
+| ENAUSDT | 25 | AVOID | - | - | - | 34.3 | 1.99 |
+| MSTRBUSDT | 25 | AVOID | - | - | - | 22.4 | 1.95 |
+| CRCLBUSDT | 25 | AVOID | - | - | - | 26.6 | 1.9 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
