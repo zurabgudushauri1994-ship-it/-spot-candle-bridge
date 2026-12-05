@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-05T13:52:41.586207+00:00
+Updated UTC: 2026-12-05T21:52:13.843007+00:00
 Status: ok | Source: binance_spot | analyzed: 99/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| STRKUSDT | 100 | ENTRY_CANDIDATE | 0.04128 | 0.03775 | 0.04834 | 57.3 | 2.19 |
-| CKBUSDT | 75 | WATCH | 0.001113 | 0.001028 | 0.001283 | 55.9 | 4.0 |
-| SNDKBUSDT | 68 | WATCH | 101.9 | 99.94 | 105.82 | 56.5 | 1.29 |
-| SOXSBUSDT | 60 | WATCH | 47.82 | 46.4 | 50.66 | 69.3 | 0.58 |
-| SNXXBUSDT | 60 | WATCH | 2.67 | 2.57 | 2.87 | 56.5 | 0.35 |
-| 币安人生USDT | 60 | WATCH | 0.4867 | 0.4643 | 0.5315 | 57.5 | 1.01 |
-| UUSDT | 50 | AVOID | - | - | - | 60.0 | 0.66 |
-| BFUSDUSDT | 50 | AVOID | - | - | - | 53.3 | 0.48 |
-| ANTBUSDT | 45 | AVOID | - | - | - | 75.6 | 0.1 |
-| RWUSDUSDT | 43 | AVOID | - | - | - | 100 | 1.25 |
-| GRAMUSDT | 40 | AVOID | - | - | - | 54.1 | 2.92 |
-| EULUSDT | 40 | AVOID | - | - | - | 52.6 | 0.8 |
-| PAXGUSDT | 38 | AVOID | - | - | - | 30.3 | 1.38 |
-| ALGOUSDT | 35 | AVOID | - | - | - | 50.3 | 0.6 |
-| MEMEUSDT | 35 | AVOID | - | - | - | 49.8 | 0.84 |
-| ASTERUSDT | 33 | AVOID | - | - | - | 46.4 | 1.23 |
-| XAUTUSDT | 30 | AVOID | - | - | - | 30.7 | 0.77 |
-| ENAUSDT | 25 | AVOID | - | - | - | 34.3 | 1.99 |
-| MSTRBUSDT | 25 | AVOID | - | - | - | 22.4 | 1.95 |
-| CRCLBUSDT | 25 | AVOID | - | - | - | 26.6 | 1.9 |
+| ARUSDT | 75 | WATCH | 1.919 | 1.734 | 2.289 | 66.3 | 0.85 |
+| DOTUSDT | 65 | WATCH | 0.512 | 0.475 | 0.586 | 63.6 | 1.15 |
+| ONDOUSDT | 65 | WATCH | 0.2262 | 0.2083 | 0.262 | 65.9 | 1.01 |
+| ALGOUSDT | 60 | WATCH | 0.1343 | 0.117 | 0.1689 | 63.6 | 0.71 |
+| CKBUSDT | 60 | WATCH | 0.001811 | 0.001592 | 0.002249 | 64.1 | 0.47 |
+| BFUSDUSDT | 60 | WATCH | 1.0003 | 1 | 1.0009 | 61.5 | 0.03 |
+| ZKUSDT | 60 | WATCH | 0.00619 | 0.00519 | 0.00819 | 62.8 | 1.0 |
+| ACTUSDT | 60 | WATCH | 0.00957 | 0.00901 | 0.01069 | 67.5 | 0.89 |
+| STRKUSDT | 53 | AVOID | - | - | - | 72.6 | 1.33 |
+| ZECUSDT | 50 | AVOID | - | - | - | 66.2 | 1.11 |
+| HYPEUSDT | 50 | AVOID | - | - | - | 53.3 | 0.29 |
+| XLMUSDT | 50 | AVOID | - | - | - | 61.2 | 0.69 |
+| HBARUSDT | 50 | AVOID | - | - | - | 75.7 | 2.39 |
+| ASTERUSDT | 50 | AVOID | - | - | - | 66.8 | 0.31 |
+| GRAMUSDT | 50 | AVOID | - | - | - | 66.0 | 0.64 |
+| TRUMPUSDT | 50 | AVOID | - | - | - | 59.3 | 0.92 |
+| ICPUSDT | 50 | AVOID | - | - | - | 64.1 | 0.74 |
+| AEROUSDT | 50 | AVOID | - | - | - | 62.8 | 0.56 |
+| ANTBUSDT | 50 | AVOID | - | - | - | 59.7 | 0.05 |
+| NEARUSDT | 48 | AVOID | - | - | - | 62.2 | 1.31 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
