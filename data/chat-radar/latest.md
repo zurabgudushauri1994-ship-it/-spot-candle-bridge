@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-09T07:38:31.406969+00:00
+Updated UTC: 2026-12-09T22:47:41.512114+00:00
 Status: ok | Source: binance_spot | analyzed: 99/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| HEIUSDT | 75 | WATCH | 0.0738 | 0.0562 | 0.109 | 82.8 | 5.16 |
-| MARSCOINUSDT | 75 | WATCH | 0.037 | 0.0356 | 0.0398 | 60.0 | 3.98 |
-| SNXXBUSDT | 75 | WATCH | 15.4 | 15.01 | 16.18 | 49.5 | 2.61 |
-| BMTUSDT | 68 | WATCH | 0.0139 | 0.012973214 | 0.015753571 | 50.2 | 1.28 |
-| RWUSDUSDT | 65 | WATCH | 1.0001 | 0.99992857 | 1.0004429 | 50.0 | 1.88 |
-| FDUSDUSDT | 65 | WATCH | 0.9958 | 0.9951 | 0.9972 | 62.5 | 4.02 |
-| TRXUSDT | 60 | WATCH | 0.2692 | 0.2679 | 0.2718 | 65.6 | 1.07 |
-| WINUSDT | 60 | WATCH | 5.2e-05 | 4.86e-05 | 5.88e-05 | 64.5 | 2.34 |
-| PORTALUSDT | 60 | WATCH | 0.01784 | 0.01602 | 0.02148 | 52.2 | 0.84 |
-| CRCLBUSDT | 60 | WATCH | 46.94 | 45.68 | 49.46 | 73.4 | 3.35 |
-| COINBUSDT | 60 | WATCH | 99.61 | 97.03 | 104.77 | 80.9 | 2.16 |
-| 牛来USDT | 58 | WATCH | 0.03404 | 0.03233 | 0.03746 | 69.2 | 1.27 |
-| INJUSDT | 55 | WATCH | 5.171 | 5.014 | 5.485 | 68.6 | 3.26 |
-| AEROUSDT | 55 | WATCH | 0.3124 | 0.3021 | 0.333 | 69.9 | 1.77 |
-| BTCUSDT | 50 | AVOID | - | - | - | 77.3 | 1.57 |
-| ZECUSDT | 50 | AVOID | - | - | - | 76.0 | 2.4 |
-| HYPEUSDT | 50 | AVOID | - | - | - | 73.9 | 4.47 |
-| PEPEUSDT | 50 | AVOID | - | - | - | 60.0 | 3.05 |
-| FFUSDT | 50 | AVOID | - | - | - | 60.4 | 0.86 |
-| AAVEUSDT | 50 | AVOID | - | - | - | 62.7 | 3.08 |
+| SKHYBUSDT | 100 | ENTRY_CANDIDATE | 135.53 | 128.77 | 149.05 | 68.0 | 1.71 |
+| SOXLBUSDT | 85 | WATCH | 37.79 | 31.97 | 49.43 | 68.1 | 0.31 |
+| SPCXBUSDT | 85 | WATCH | 139.19 | 136.1 | 145.37 | 68.6 | 0.33 |
+| CRCLBUSDT | 85 | WATCH | 49.5 | 47.92 | 52.66 | 65.7 | 0.04 |
+| SNXXBUSDT | 85 | WATCH | 18.49 | 15.97 | 23.53 | 64.6 | 0.97 |
+| COINBUSDT | 85 | WATCH | 108.54 | 105.08 | 115.46 | 69.5 | 0.37 |
+| SNDKBUSDT | 75 | WATCH | 95.73 | 88.85 | 109.49 | 64.2 | 0.62 |
+| HYPEUSDT | 70 | WATCH | 64.09 | 61.45 | 69.37 | 81.5 | 0.69 |
+| KORUBUSDT | 70 | WATCH | 8.2 | 7.34 | 9.92 | 75.3 | 0.86 |
+| EWYBUSDT | 70 | WATCH | 152.23 | 146.64 | 163.41 | 73.7 | 0.13 |
+| BTCUSDT | 60 | WATCH | 50276.03 | 49123 | 52582.09 | 69.3 | 0.27 |
+| SOLUSDT | 60 | WATCH | 62.2 | 60.55 | 65.5 | 67.6 | 0.45 |
+| SUIUSDT | 60 | WATCH | 0.5975 | 0.58 | 0.6325 | 67.1 | 0.39 |
+| LTCUSDT | 60 | WATCH | 35.8 | 35.07 | 37.26 | 63.8 | 0.37 |
+| ADAUSDT | 60 | WATCH | 0.1306 | 0.1275 | 0.1368 | 61.2 | 0.4 |
+| MSTRBUSDT | 60 | WATCH | 70.42 | 67.72 | 75.82 | 64.1 | 0.38 |
+| MUBUSDT | 60 | WATCH | 743.64 | 707.41 | 816.1 | 58.3 | 0.51 |
+| ANTBUSDT | 60 | WATCH | 120.58 | 117.63 | 126.48 | 61.6 | 0.51 |
+| WLDUSDT | 60 | WATCH | 0.2087 | 0.2015 | 0.2231 | 69.2 | 0.2 |
+| PUMPUSDT | 60 | WATCH | 0.002464 | 0.002388 | 0.002616 | 60.9 | 0.64 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
