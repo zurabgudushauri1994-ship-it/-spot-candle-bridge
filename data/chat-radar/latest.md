@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-10T10:54:42.646078+00:00
+Updated UTC: 2026-12-11T04:21:09.199914+00:00
 Status: ok | Source: binance_spot | analyzed: 99/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| NMRUSDT | 85 | ENTRY_CANDIDATE | 8.17 | 7.27 | 9.97 | 84.9 | 16.58 |
-| HEIUSDT | 65 | WATCH | 0.0505 | 0.045 | 0.0615 | 55.8 | 1.54 |
-| SPCXBUSDT | 60 | WATCH | 138.85 | 137.12 | 142.31 | 54.2 | 0.75 |
-| IOTXUSDT | 60 | WATCH | 0.004295 | 0.003946 | 0.004993 | 56.5 | 0.64 |
-| ANTBUSDT | 60 | WATCH | 120.05 | 117.86 | 124.43 | 59.6 | 1.0 |
-| EDENUSDT | 58 | WATCH | 0.13955 | 0.12716857 | 0.16431286 | 57.0 | 1.45 |
-| API3USDT | 58 | WATCH | 0.1652 | 0.1508 | 0.194 | 64.3 | 1.16 |
-| 1000CHEEMSUSDT | 50 | AVOID | - | - | - | 75.0 | 1.53 |
-| NVDABUSDT | 45 | AVOID | - | - | - | 38.3 | 2.56 |
-| UMAUSDT | 43 | AVOID | - | - | - | 85.1 | 1.31 |
-| USD1USDT | 40 | AVOID | - | - | - | 53.7 | 0.22 |
-| SOXSBUSDT | 40 | AVOID | - | - | - | 60.6 | 1.62 |
-| AAVEUSDT | 35 | AVOID | - | - | - | 36.6 | 0.61 |
-| KORUBUSDT | 35 | AVOID | - | - | - | 31.6 | 1.77 |
-| PORTALUSDT | 35 | AVOID | - | - | - | 46.1 | 0.67 |
-| SNXXBUSDT | 35 | AVOID | - | - | - | 44.7 | 1.6 |
-| ASTERUSDT | 35 | AVOID | - | - | - | 40.6 | 0.72 |
-| RWUSDUSDT | 33 | AVOID | - | - | - | 54.5 | 1.22 |
-| TRXUSDT | 30 | AVOID | - | - | - | 38.5 | 0.63 |
-| MUBUSDT | 30 | AVOID | - | - | - | 42.1 | 0.18 |
+| LTCUSDT | 100 | ENTRY_CANDIDATE | 37 | 35.61 | 39.78 | 63.6 | 2.32 |
+| 1000CHEEMSUSDT | 90 | WATCH | 0.000284 | 0.000266 | 0.00032 | 69.4 | 2.15 |
+| FDUSDUSDT | 75 | WATCH | 0.9989 | 0.9977 | 1.0013 | 52.6 | 2.6 |
+| PORTALUSDT | 75 | WATCH | 0.01977 | 0.01813 | 0.02305 | 66.8 | 3.4 |
+| ALGOUSDT | 68 | WATCH | 0.0993 | 0.095 | 0.1079 | 57.6 | 1.41 |
+| USDCUSDT | 65 | WATCH | 1.00074 | 1.00062 | 1.00098 | 54.1 | 1.59 |
+| WOOUSDT | 65 | WATCH | 0.01521 | 0.01264 | 0.02035 | 63.3 | 1.71 |
+| PEPEUSDT | 60 | WATCH | 3.72e-06 | 3.6e-06 | 3.96e-06 | 60.9 | 0.9 |
+| SHELLUSDT | 60 | WATCH | 0.03802 | 0.03524 | 0.04358 | 52.7 | 0.78 |
+| APEUSDT | 60 | WATCH | 0.0518 | 0.05 | 0.0554 | 56.8 | 0.87 |
+| NMRUSDT | 60 | WATCH | 7.73 | 7.33 | 8.53 | 65.3 | 0.42 |
+| WLDUSDT | 58 | WATCH | 0.2034 | 0.1978 | 0.2146 | 60.7 | 1.18 |
+| KITEUSDT | 53 | AVOID | - | - | - | 51.3 | 1.26 |
+| USD1USDT | 50 | AVOID | - | - | - | 67.8 | 0.98 |
+| RLUSDUSDT | 50 | AVOID | - | - | - | 55.6 | 0.0 |
+| UUSDT | 50 | AVOID | - | - | - | 50.0 | 0.1 |
+| DOGEUSDT | 50 | AVOID | - | - | - | 61.0 | 1.0 |
+| ADAUSDT | 50 | AVOID | - | - | - | 60.0 | 0.95 |
+| SOXSBUSDT | 50 | AVOID | - | - | - | 56.1 | 0.1 |
+| XLMUSDT | 50 | AVOID | - | - | - | 75.9 | 17.6 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
