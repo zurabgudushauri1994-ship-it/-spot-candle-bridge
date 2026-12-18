@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-18T08:30:47.083692+00:00
+Updated UTC: 2026-12-18T15:18:03.047442+00:00
 Status: ok | Source: binance_spot | analyzed: 99/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| ALGOUSDT | 100 | ENTRY_CANDIDATE | 0.1053 | 0.1012 | 0.1135 | 65.0 | 2.54 |
-| PEPEUSDT | 75 | WATCH | 3.81e-06 | 3.73e-06 | 3.97e-06 | 66.7 | 4.56 |
-| FFUSDT | 75 | WATCH | 0.04568 | 0.045 | 0.04704 | 49.2 | 2.76 |
-| SKYUSDT | 75 | WATCH | 0.04616 | 0.04558 | 0.04732 | 59.4 | 4.25 |
-| RAYUSDT | 68 | WATCH | 1.2109 | 1.1955 | 1.2417 | 49.8 | 1.45 |
-| EGLDUSDT | 65 | WATCH | 2.451 | 2.232 | 2.889 | 57.7 | 1.61 |
-| FRAXUSDT | 65 | WATCH | 0.3454 | 0.3257 | 0.3848 | 49.2 | 1.78 |
-| FLOKIUSDT | 65 | WATCH | 1.626e-05 | 1.519e-05 | 1.84e-05 | 61.7 | 28.71 |
-| STXUSDT | 65 | WATCH | 0.1848 | 0.1803 | 0.1938 | 58.4 | 2.56 |
-| MARSCOINUSDT | 65 | WATCH | 0.0363 | 0.0356 | 0.0377 | 50.0 | 3.84 |
-| NVDABUSDT | 60 | WATCH | 134.6 | 133.03 | 137.74 | 58.8 | 1.54 |
-| INITUSDT | 60 | WATCH | 0.24957 | 0.2323 | 0.28411 | 56.0 | 0.89 |
-| RWUSDUSDT | 60 | WATCH | 1.0002 | 1.0000393 | 1.0005214 | 50.0 | 0.11 |
-| SPCXBUSDT | 60 | WATCH | 151.52 | 150.95 | 152.66 | 62.9 | 0.76 |
-| PUMPUSDT | 60 | WATCH | 0.002601 | 0.00254 | 0.002723 | 65.2 | 0.5 |
-| AAVEUSDT | 60 | WATCH | 92.5 | 91.48 | 94.54 | 58.1 | 1.65 |
-| TQQQBUSDT | 60 | WATCH | 50.41 | 49.76 | 51.71 | 62.6 | 0.69 |
-| QQQBUSDT | 60 | WATCH | 663.21 | 660.28 | 669.07 | 63.3 | 0.54 |
-| EIGENUSDT | 60 | WATCH | 0.0745 | 0.0733 | 0.0769 | 55.8 | 0.69 |
-| NMRUSDT | 60 | WATCH | 9.07 | 8.75 | 9.71 | 60.3 | 0.42 |
+| EGLDUSDT | 100 | ENTRY_CANDIDATE | 2.514 | 2.387 | 2.768 | 59.6 | 1.86 |
+| FFUSDT | 85 | ENTRY_CANDIDATE | 0.0488 | 0.04552 | 0.05536 | 71.8 | 1.63 |
+| ETHUSDT | 75 | WATCH | 1466.91 | 1419.53 | 1561.67 | 67.6 | 1.88 |
+| UNIUSDT | 75 | WATCH | 4.074 | 3.958 | 4.306 | 65.0 | 1.97 |
+| ANTBUSDT | 75 | WATCH | 142.34 | 136.31 | 154.4 | 59.3 | 2.75 |
+| TQQQBUSDT | 75 | WATCH | 51.32 | 50.36 | 53.24 | 60.3 | 2.99 |
+| QNTUSDT | 75 | WATCH | 118.43 | 115.24 | 124.81 | 61.3 | 1.76 |
+| ASTERUSDT | 75 | WATCH | 0.4 | 0.3951 | 0.4098 | 63.3 | 3.13 |
+| MARSCOINUSDT | 75 | WATCH | 0.0375 | 0.0355 | 0.0415 | 65.1 | 2.14 |
+| WLFIUSDT | 75 | WATCH | 0.0067 | 0.0065 | 0.0071 | 66.7 | 2.02 |
+| SUIUSDT | 68 | WATCH | 0.5711 | 0.556 | 0.6013 | 68.8 | 1.2 |
+| LINKUSDT | 68 | WATCH | 7.67 | 7.474 | 8.062 | 63.3 | 1.41 |
+| QQQBUSDT | 68 | WATCH | 666.89 | 662.82 | 675.03 | 60.1 | 1.37 |
+| GOOGLBUSDT | 65 | WATCH | 278.01 | 276.35 | 281.33 | 49.8 | 4.97 |
+| MONUSDT | 60 | WATCH | 0.00831 | 0.008001 | 0.008928 | 62.5 | 0.82 |
+| CRCLBUSDT | 60 | WATCH | 45 | 42.33 | 50.34 | 77.9 | 1.88 |
+| MMTUSDT | 60 | WATCH | 0.1433 | 0.1386 | 0.1527 | 60.0 | 0.71 |
+| PUMPUSDT | 60 | WATCH | 0.002625 | 0.002586 | 0.002703 | 53.7 | 0.88 |
+| NBISBUSDT | 60 | WATCH | 104.59 | 99.15 | 115.47 | 72.2 | 4.31 |
+| WBETHUSDT | 60 | WATCH | 1630 | 1578.38 | 1733.24 | 69.3 | 0.97 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
