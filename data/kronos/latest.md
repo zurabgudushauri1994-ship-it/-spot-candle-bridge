@@ -1,20 +1,20 @@
 # Bybit + Kronos – ChatGPT-raportti
 
-Päivitetty (UTC): 2026-12-17T23:29:29.343085+00:00
+Päivitetty (UTC): 2026-12-18T02:38:43.766207+00:00
 
 Kronos-mini on ajettu oikeilla Bybit Spot -kynttilöillä. Ennuste on tutkimustulos; mallin luotettavuutta tai tuottoa ei ole vahvistettu.
 
 | Pari | Aikaväli | Trend | RSI | Kronos-suunta | Ennustettu muutos | MAE / ennallaan-baseline |
 |---|---|---|---:|---|---:|---|
-| BTCUSDT | 15m | mixed | 37.7 | up | +0.41% | 0.370% / 0.318% |
-| BTCUSDT | 1h | up | 55.6 | down | -0.56% | 0.542% / 0.626% |
-| BTCUSDT | 4h | mixed | 52.2 | hylätty | – | 1.967% / 1.612% |
-| SOLUSDT | 15m | mixed | 34.0 | up | +0.59% | 0.465% / 0.408% |
-| SOLUSDT | 1h | up | 57.8 | up | +0.41% | 0.556% / 0.582% |
-| SOLUSDT | 4h | mixed | 58.3 | down | -1.84% | 1.723% / 2.012% |
-| PUMPUSDT | 15m | mixed | 42.3 | hylätty | – | 0.511% / 0.460% |
-| PUMPUSDT | 1h | up | 61.2 | hylätty | – | 1.107% / 0.555% |
-| PUMPUSDT | 4h | up | 63.1 | down | -2.16% | 2.546% / 2.122% |
+| BTCUSDT | 15m | down | 31.7 | down | -1.12% | 0.770% / 0.467% |
+| BTCUSDT | 1h | mixed | 49.0 | down | -0.25% | 1.146% / 0.944% |
+| BTCUSDT | 4h | down | 45.3 | hylätty | – | 3.427% / 2.157% |
+| SOLUSDT | 15m | down | 25.5 | up | +0.79% | 0.717% / 0.481% |
+| SOLUSDT | 1h | mixed | 46.1 | down | -0.92% | 1.670% / 1.433% |
+| SOLUSDT | 4h | down | 48.7 | hylätty | – | 2.045% / 1.832% |
+| PUMPUSDT | 15m | mixed | 46.0 | hylätty | – | 0.527% / 0.399% |
+| PUMPUSDT | 1h | up | 59.8 | down | -0.23% | 0.911% / 1.031% |
+| PUMPUSDT | 4h | up | 59.8 | down | -1.01% | 3.757% / 3.081% |
 
 Kukin ennuste kattaa seuraavat 4 kynttilää. Viiden simuloidun polun vaihteluväli ei ole kalibroitu todennäköisyys. Testi sisältää vain 3 historiallista ennustehetkeä per aikaväli; ei näyttöä kaupankäynnin kannattavuudesta.
 
