@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "status": "ok",
-  "generated_at_utc": "2026-12-18T15:25:56.105228+00:00",
-  "input_generated_at_utc": "2026-12-18T15:25:50.044Z",
-  "input_sha256": "b8199aa9a835b173064027757acd62340f398fd69c8f1259c6ccab316613543a",
+  "generated_at_utc": "2026-12-18T19:59:23.697571+00:00",
+  "input_generated_at_utc": "2026-12-18T19:59:15.182Z",
+  "input_sha256": "80072fcb814e56ace47f06235b27aa0d91ddacde770785bb214d94b4260b2f3b",
   "source": "bybit_spot",
   "model": {
     "id": "NeoQuasar/Kronos-mini",
@@ -26,314 +26,222 @@
     "BTCUSDT": {
       "15m": {
         "input_candles": 200,
-        "last_closed_at_utc": "2026-12-18T15:15:00Z",
+        "last_closed_at_utc": "2026-12-18T19:45:00Z",
         "technical": {
-          "last_close": 44889.3,
-          "ema20": 44485.16731807524,
-          "ema50": 44650.064473021404,
-          "rsi14": 59.44146741101071,
-          "atr14": 300.825583238554,
-          "macd_histogram": 86.65023270236445,
-          "volume_vs_previous20": 0.9097119838297973,
-          "trend": "mixed",
+          "last_close": 45707.1,
+          "ema20": 45469.61005786375,
+          "ema50": 45142.020239165904,
+          "rsi14": 59.91668737185656,
+          "atr14": 286.55404833448864,
+          "macd_histogram": 0.16905128416902926,
+          "volume_vs_previous20": 0.47875180904920406,
+          "trend": "up",
           "breakout_previous20": false
         },
         "forecast": {
           "status": "ok",
           "future_open_times_utc": [
-            "2026-12-18T15:15:00Z",
-            "2026-12-18T15:30:00Z",
-            "2026-12-18T15:45:00Z",
-            "2026-12-18T16:00:00Z"
+            "2026-12-18T19:45:00Z",
+            "2026-12-18T20:00:00Z",
+            "2026-12-18T20:15:00Z",
+            "2026-12-18T20:30:00Z"
           ],
           "median_ohlcv": [
             [
-              44870.36328125,
-              45238.68359375,
-              44642.23828125,
-              45013.984375,
-              271.60528564453125
+              45720.19140625,
+              45796.546875,
+              45679.89453125,
+              45739.20703125,
+              107.85710144042969
             ],
             [
-              44989.22265625,
-              45069.859375,
-              44893.12109375,
-              44967.34765625,
-              212.6927490234375
+              45755.5546875,
+              45845.49609375,
+              45577.765625,
+              45719.6640625,
+              144.79649353027344
             ],
             [
-              44990.6796875,
-              45113.9296875,
-              44812.6484375,
-              45050.01171875,
-              163.91497802734375
+              45660.76953125,
+              45750.43359375,
+              45645.9140625,
+              45708.8515625,
+              102.00956726074219
             ],
             [
-              44999.84375,
-              45076.91796875,
-              44792.93359375,
-              44845.4453125,
-              241.8628692626953
+              45681.84375,
+              45728.62109375,
+              45479.7109375,
+              45667.8359375,
+              121.884521484375
             ]
           ],
           "close_min": [
-            44699.60546875,
-            44526.74609375,
-            44495.9609375,
-            44440.03125
+            45664.9375,
+            45597.70703125,
+            45516.6484375,
+            45515.2421875
           ],
           "close_max": [
-            45416.86328125,
-            45376.21484375,
-            45576.4609375,
-            45112.39453125
+            45793.96484375,
+            45807.50390625,
+            45863.48046875,
+            45835.06640625
           ],
           "sampled_close_paths": [
             [
-              44699.60546875,
-              44526.74609375,
-              44495.9609375,
-              44440.03125
+              45747.39453125,
+              45807.50390625,
+              45863.48046875,
+              45835.06640625
             ],
             [
-              44710.01953125,
-              44620.984375,
-              44609.96484375,
-              44512.4375
+              45739.20703125,
+              45781.078125,
+              45731.96484375,
+              45745.04296875
             ],
             [
-              45416.86328125,
-              45376.21484375,
-              45576.4609375,
-              45112.39453125
+              45664.9375,
+              45597.70703125,
+              45708.25,
+              45667.8359375
             ],
             [
-              45221.71484375,
-              45144.359375,
-              45050.01171875,
-              44845.4453125
+              45793.96484375,
+              45605.44140625,
+              45708.8515625,
+              45515.2421875
             ],
             [
-              45013.984375,
-              44967.34765625,
-              45054.03515625,
-              45102.29296875
+              45664.9375,
+              45719.6640625,
+              45516.6484375,
+              45580.07421875
             ]
           ],
           "sampled_paths": 5,
           "dispersion_is_calibrated_confidence_interval": false,
-          "terminal_median_return_pct": -0.09769519128166593,
+          "terminal_median_return_pct": -0.08590363969711579,
           "bias": "down"
         },
         "evaluation": {
           "cutoffs": 3,
           "predicted_candles_per_cutoff": 4,
-          "kronos_close_mae_pct": 0.8250157357615067,
-          "flat_price_close_mae_pct": 0.7209044682030783,
-          "beats_flat_on_this_sample": false,
-          "direction_correct_cutoffs": 2,
-          "validation_status": "small_holdout_smoke_test_only",
-          "profitable_after_costs": "not_tested"
-        }
-      },
-      "1h": {
-        "input_candles": 200,
-        "last_closed_at_utc": "2026-12-18T15:00:00Z",
-        "technical": {
-          "last_close": 44767.8,
-          "ema20": 44803.051758993504,
-          "ema50": 44950.80791842628,
-          "rsi14": 48.59299836237076,
-          "atr14": 541.6399489900332,
-          "macd_histogram": -68.37097104591436,
-          "volume_vs_previous20": 1.6520229347022841,
-          "trend": "down",
-          "breakout_previous20": false
-        },
-        "forecast": {
-          "status": "ok",
-          "future_open_times_utc": [
-            "2026-12-18T15:00:00Z",
-            "2026-12-18T16:00:00Z",
-            "2026-12-18T17:00:00Z",
-            "2026-12-18T18:00:00Z"
-          ],
-          "median_ohlcv": [
-            [
-              45086.921875,
-              45428.64453125,
-              44705.484375,
-              44973.04296875,
-              947.707763671875
-            ],
-            [
-              44970.38671875,
-              45257.49609375,
-              44660.484375,
-              45075.8828125,
-              910.8702392578125
-            ],
-            [
-              44903.76171875,
-              45268.359375,
-              44729.015625,
-              45029.5703125,
-              815.5078125
-            ],
-            [
-              44872.8515625,
-              45208.63671875,
-              44640.26953125,
-              44947.80859375,
-              798.060302734375
-            ]
-          ],
-          "close_min": [
-            44626.8828125,
-            44374.58203125,
-            44074.34375,
-            43655.3203125
-          ],
-          "close_max": [
-            45377.9609375,
-            45405.16796875,
-            45178.0625,
-            45047.91015625
-          ],
-          "sampled_close_paths": [
-            [
-              44973.04296875,
-              44822.546875,
-              45029.5703125,
-              44992.953125
-            ],
-            [
-              44946.41796875,
-              45075.8828125,
-              44765.05859375,
-              44947.80859375
-            ],
-            [
-              45163.01171875,
-              45352.8984375,
-              45110.375,
-              45047.91015625
-            ],
-            [
-              44626.8828125,
-              44374.58203125,
-              44074.34375,
-              43655.3203125
-            ],
-            [
-              45377.9609375,
-              45405.16796875,
-              45178.0625,
-              44810.078125
-            ]
-          ],
-          "sampled_paths": 5,
-          "dispersion_is_calibrated_confidence_interval": false,
-          "terminal_median_return_pct": 0.4020939017552738,
-          "bias": "up"
-        },
-        "evaluation": {
-          "cutoffs": 3,
-          "predicted_candles_per_cutoff": 4,
-          "kronos_close_mae_pct": 0.9921098808895702,
-          "flat_price_close_mae_pct": 0.5121869514929669,
-          "beats_flat_on_this_sample": false,
-          "direction_correct_cutoffs": 0,
-          "validation_status": "small_holdout_smoke_test_only",
-          "profitable_after_costs": "not_tested"
-        }
-      },
-      "4h": {
-        "input_candles": 200,
-        "last_closed_at_utc": "2026-12-18T12:00:00Z",
-        "technical": {
-          "last_close": 44531.2,
-          "ema20": 45131.25215714188,
-          "ema50": 46263.29417658899,
-          "rsi14": 43.46244070768069,
-          "atr14": 1076.185728648557,
-          "macd_histogram": 108.84024067759424,
-          "volume_vs_previous20": 1.1201080199934135,
-          "trend": "down",
-          "breakout_previous20": false
-        },
-        "forecast": {
-          "status": "rejected",
-          "reason": "model_generated_invalid_ohlcv",
-          "invalid_paths": 1
-        },
-        "evaluation": {
-          "cutoffs": 3,
-          "predicted_candles_per_cutoff": 4,
-          "kronos_close_mae_pct": 1.2687975477216737,
-          "flat_price_close_mae_pct": 1.6752005188568957,
+          "kronos_close_mae_pct": 0.40050433882618747,
+          "flat_price_close_mae_pct": 0.41815545880583593,
           "beats_flat_on_this_sample": true,
           "direction_correct_cutoffs": 2,
           "validation_status": "small_holdout_smoke_test_only",
           "profitable_after_costs": "not_tested"
         }
-      }
-    },
-    "SOLUSDT": {
-      "15m": {
-        "input_candles": 200,
-        "last_closed_at_utc": "2026-12-18T15:15:00Z",
-        "technical": {
-          "last_close": 55.59,
-          "ema20": 55.30073895796781,
-          "ema50": 55.539355346609334,
-          "rsi14": 56.02172713241863,
-          "atr14": 0.3270244898910125,
-          "macd_histogram": 0.08237555032385978,
-          "volume_vs_previous20": 1.454415808230574,
-          "trend": "mixed",
-          "breakout_previous20": false
-        },
-        "forecast": {
-          "status": "rejected",
-          "reason": "model_generated_invalid_ohlcv",
-          "invalid_paths": 3
-        },
-        "evaluation": {
-          "cutoffs": 3,
-          "predicted_candles_per_cutoff": 4,
-          "kronos_close_mae_pct": 0.6387571058089643,
-          "flat_price_close_mae_pct": 0.6373559419504345,
-          "beats_flat_on_this_sample": false,
-          "direction_correct_cutoffs": 3,
-          "validation_status": "small_holdout_smoke_test_only",
-          "profitable_after_costs": "not_tested"
-        }
       },
       "1h": {
         "input_candles": 200,
-        "last_closed_at_utc": "2026-12-18T15:00:00Z",
+        "last_closed_at_utc": "2026-12-18T19:00:00Z",
         "technical": {
-          "last_close": 55.58,
-          "ema20": 55.762082942264655,
-          "ema50": 55.921612120526795,
-          "rsi14": 46.807344329972196,
-          "atr14": 0.6271269348881956,
-          "macd_histogram": -0.10276350368456877,
-          "volume_vs_previous20": 2.392783634987222,
-          "trend": "down",
+          "last_close": 45809.3,
+          "ema20": 45065.75720128692,
+          "ema50": 45044.992741250004,
+          "rsi14": 61.366828160709865,
+          "atr14": 562.4134201732114,
+          "macd_histogram": 130.0127269346809,
+          "volume_vs_previous20": 0.6790750151201436,
+          "trend": "up",
           "breakout_previous20": false
         },
         "forecast": {
-          "status": "rejected",
-          "reason": "model_generated_invalid_ohlcv",
-          "invalid_paths": 1
+          "status": "ok",
+          "future_open_times_utc": [
+            "2026-12-18T19:00:00Z",
+            "2026-12-18T20:00:00Z",
+            "2026-12-18T21:00:00Z",
+            "2026-12-18T22:00:00Z"
+          ],
+          "median_ohlcv": [
+            [
+              45696.0546875,
+              45927.015625,
+              45435.9375,
+              45728.37109375,
+              583.7741088867188
+            ],
+            [
+              45744.4453125,
+              46006.01953125,
+              45236.78515625,
+              45670.19921875,
+              676.8253784179688
+            ],
+            [
+              45598.625,
+              45760.51953125,
+              45270.96875,
+              45406.0546875,
+              667.2723388671875
+            ],
+            [
+              45486.3515625,
+              45632.11328125,
+              45157.38671875,
+              45278.203125,
+              750.5271606445312
+            ]
+          ],
+          "close_min": [
+            45439.47265625,
+            45181.83203125,
+            44965.16015625,
+            44804.2890625
+          ],
+          "close_max": [
+            45891.48046875,
+            46323.0390625,
+            45653.43359375,
+            45365.09765625
+          ],
+          "sampled_close_paths": [
+            [
+              45439.47265625,
+              45181.83203125,
+              45653.43359375,
+              45278.203125
+            ],
+            [
+              45891.48046875,
+              45670.19921875,
+              45406.0546875,
+              45329.87890625
+            ],
+            [
+              45739.49609375,
+              46323.0390625,
+              45585.0859375,
+              45365.09765625
+            ],
+            [
+              45694.40625,
+              45942.41796875,
+              44965.16015625,
+              45238.38671875
+            ],
+            [
+              45728.37109375,
+              45582.34765625,
+              45364.73828125,
+              44804.2890625
+            ]
+          ],
+          "sampled_paths": 5,
+          "dispersion_is_calibrated_confidence_interval": false,
+          "terminal_median_return_pct": -1.1593647468963741,
+          "bias": "down"
         },
         "evaluation": {
           "cutoffs": 3,
           "predicted_candles_per_cutoff": 4,
-          "kronos_close_mae_pct": 0.999300326124822,
-          "flat_price_close_mae_pct": 0.5206559225761364,
+          "kronos_close_mae_pct": 1.0139236285112703,
+          "flat_price_close_mae_pct": 0.9556416415562867,
           "beats_flat_on_this_sample": false,
           "direction_correct_cutoffs": 1,
           "validation_status": "small_holdout_smoke_test_only",
@@ -342,16 +250,16 @@
       },
       "4h": {
         "input_candles": 200,
-        "last_closed_at_utc": "2026-12-18T12:00:00Z",
+        "last_closed_at_utc": "2026-12-18T16:00:00Z",
         "technical": {
-          "last_close": 55.32,
-          "ema20": 55.984360757708416,
-          "ema50": 57.20844393376747,
-          "rsi14": 44.65327761353996,
-          "atr14": 1.317142337833575,
-          "macd_histogram": 0.11678876179265807,
-          "volume_vs_previous20": 0.6875183588539859,
-          "trend": "down",
+          "last_close": 45371.0,
+          "ema20": 45154.085287737806,
+          "ema50": 46228.749378571476,
+          "rsi14": 50.05064151575263,
+          "atr14": 1121.8084945332573,
+          "macd_histogram": 138.68563668042913,
+          "volume_vs_previous20": 1.212010253840227,
+          "trend": "mixed",
           "breakout_previous20": false
         },
         "forecast": {
@@ -362,10 +270,184 @@
         "evaluation": {
           "cutoffs": 3,
           "predicted_candles_per_cutoff": 4,
-          "kronos_close_mae_pct": 2.8188636746947706,
-          "flat_price_close_mae_pct": 2.783670489673189,
+          "kronos_close_mae_pct": 2.522680184215198,
+          "flat_price_close_mae_pct": 1.8465597282559734,
           "beats_flat_on_this_sample": false,
-          "direction_correct_cutoffs": 2,
+          "direction_correct_cutoffs": 0,
+          "validation_status": "small_holdout_smoke_test_only",
+          "profitable_after_costs": "not_tested"
+        }
+      }
+    },
+    "SOLUSDT": {
+      "15m": {
+        "input_candles": 200,
+        "last_closed_at_utc": "2026-12-18T19:45:00Z",
+        "technical": {
+          "last_close": 57.92,
+          "ema20": 57.082403916319215,
+          "ema50": 56.42207985336942,
+          "rsi14": 70.70507485997194,
+          "atr14": 0.34951234983724183,
+          "macd_histogram": 0.06778267694113926,
+          "volume_vs_previous20": 0.8690289641824526,
+          "trend": "up",
+          "breakout_previous20": false
+        },
+        "forecast": {
+          "status": "rejected",
+          "reason": "model_generated_invalid_ohlcv",
+          "invalid_paths": 1
+        },
+        "evaluation": {
+          "cutoffs": 3,
+          "predicted_candles_per_cutoff": 4,
+          "kronos_close_mae_pct": 0.5246885343474813,
+          "flat_price_close_mae_pct": 0.3602230104285486,
+          "beats_flat_on_this_sample": false,
+          "direction_correct_cutoffs": 0,
+          "validation_status": "small_holdout_smoke_test_only",
+          "profitable_after_costs": "not_tested"
+        }
+      },
+      "1h": {
+        "input_candles": 200,
+        "last_closed_at_utc": "2026-12-18T19:00:00Z",
+        "technical": {
+          "last_close": 57.93,
+          "ema20": 56.23126305889754,
+          "ema50": 56.10222353549037,
+          "rsi14": 66.91460591074065,
+          "atr14": 0.7017298346434906,
+          "macd_histogram": 0.2525864975044768,
+          "volume_vs_previous20": 0.9456172053190035,
+          "trend": "up",
+          "breakout_previous20": false
+        },
+        "forecast": {
+          "status": "ok",
+          "future_open_times_utc": [
+            "2026-12-18T19:00:00Z",
+            "2026-12-18T20:00:00Z",
+            "2026-12-18T21:00:00Z",
+            "2026-12-18T22:00:00Z"
+          ],
+          "median_ohlcv": [
+            [
+              57.801719665527344,
+              58.06709289550781,
+              57.57444763183594,
+              57.79315185546875,
+              15297.62890625
+            ],
+            [
+              57.80360412597656,
+              58.04397964477539,
+              57.70602798461914,
+              57.897666931152344,
+              17729.21484375
+            ],
+            [
+              57.86555862426758,
+              58.20773696899414,
+              57.70817947387695,
+              57.96741485595703,
+              16246.4384765625
+            ],
+            [
+              57.82426452636719,
+              58.03574752807617,
+              57.564151763916016,
+              57.81838607788086,
+              16655.283203125
+            ]
+          ],
+          "close_min": [
+            57.42106628417969,
+            57.798736572265625,
+            57.75948715209961,
+            57.6177864074707
+          ],
+          "close_max": [
+            58.18034744262695,
+            58.314186096191406,
+            58.13319778442383,
+            58.52773666381836
+          ],
+          "sampled_close_paths": [
+            [
+              57.774742126464844,
+              57.897666931152344,
+              57.75948715209961,
+              57.75163269042969
+            ],
+            [
+              57.42106628417969,
+              57.82632827758789,
+              58.041683197021484,
+              57.81838607788086
+            ],
+            [
+              57.79315185546875,
+              57.798736572265625,
+              57.95247268676758,
+              58.48426055908203
+            ],
+            [
+              57.86206817626953,
+              58.1212158203125,
+              58.13319778442383,
+              58.52773666381836
+            ],
+            [
+              58.18034744262695,
+              58.314186096191406,
+              57.96741485595703,
+              57.6177864074707
+            ]
+          ],
+          "sampled_paths": 5,
+          "dispersion_is_calibrated_confidence_interval": false,
+          "terminal_median_return_pct": -0.1926703299139354,
+          "bias": "down"
+        },
+        "evaluation": {
+          "cutoffs": 3,
+          "predicted_candles_per_cutoff": 4,
+          "kronos_close_mae_pct": 1.1737338839754177,
+          "flat_price_close_mae_pct": 1.292274698505412,
+          "beats_flat_on_this_sample": true,
+          "direction_correct_cutoffs": 1,
+          "validation_status": "small_holdout_smoke_test_only",
+          "profitable_after_costs": "not_tested"
+        }
+      },
+      "4h": {
+        "input_candles": 200,
+        "last_closed_at_utc": "2026-12-18T16:00:00Z",
+        "technical": {
+          "last_close": 56.31,
+          "ema20": 56.01537402358177,
+          "ema50": 57.173988281707686,
+          "rsi14": 50.69598332691698,
+          "atr14": 1.3509182105579893,
+          "macd_histogram": 0.13748646940224712,
+          "volume_vs_previous20": 1.287333090775869,
+          "trend": "mixed",
+          "breakout_previous20": false
+        },
+        "forecast": {
+          "status": "rejected",
+          "reason": "model_generated_invalid_ohlcv",
+          "invalid_paths": 1
+        },
+        "evaluation": {
+          "cutoffs": 3,
+          "predicted_candles_per_cutoff": 4,
+          "kronos_close_mae_pct": 2.012444874902675,
+          "flat_price_close_mae_pct": 1.6036436006098154,
+          "beats_flat_on_this_sample": false,
+          "direction_correct_cutoffs": 3,
           "validation_status": "small_holdout_smoke_test_only",
           "profitable_after_costs": "not_tested"
         }
@@ -374,140 +456,58 @@
     "PUMPUSDT": {
       "15m": {
         "input_candles": 200,
-        "last_closed_at_utc": "2026-12-18T15:15:00Z",
+        "last_closed_at_utc": "2026-12-18T19:45:00Z",
         "technical": {
-          "last_close": 0.002624,
-          "ema20": 0.002618458144916272,
-          "ema50": 0.0026012912015915216,
-          "rsi14": 52.90150737329946,
-          "atr14": 2.099167314958769e-05,
-          "macd_histogram": 3.704077444142889e-07,
-          "volume_vs_previous20": 1.6234254626698248,
+          "last_close": 0.002781,
+          "ema20": 0.002702238197383405,
+          "ema50": 0.0026538324622146507,
+          "rsi14": 81.30712150495911,
+          "atr14": 2.2636574952962937e-05,
+          "macd_histogram": 8.853582978667244e-06,
+          "volume_vs_previous20": 0.599142297425839,
           "trend": "up",
-          "breakout_previous20": false
+          "breakout_previous20": true
         },
         "forecast": {
-          "status": "ok",
-          "future_open_times_utc": [
-            "2026-12-18T15:15:00Z",
-            "2026-12-18T15:30:00Z",
-            "2026-12-18T15:45:00Z",
-            "2026-12-18T16:00:00Z"
-          ],
-          "median_ohlcv": [
-            [
-              0.0026208944618701935,
-              0.0026311802212148905,
-              0.0026116706430912018,
-              0.002619735198095441,
-              19990380.0
-            ],
-            [
-              0.0026238681748509407,
-              0.0026335129514336586,
-              0.002617417834699154,
-              0.0026235186960548162,
-              21770946.0
-            ],
-            [
-              0.002619606675580144,
-              0.0026300607714802027,
-              0.00260936189442873,
-              0.002625257708132267,
-              11143530.0
-            ],
-            [
-              0.0026158576365560293,
-              0.0026290947571396828,
-              0.0026042067911475897,
-              0.002610596129670739,
-              13392494.0
-            ]
-          ],
-          "close_min": [
-            0.0026023867540061474,
-            0.002604688750579953,
-            0.0025954674929380417,
-            0.0026065551210194826
-          ],
-          "close_max": [
-            0.0026254267431795597,
-            0.002630934352055192,
-            0.0026402350049465895,
-            0.0026450413279235363
-          ],
-          "sampled_close_paths": [
-            [
-              0.002606483642011881,
-              0.002604688750579953,
-              0.0025954674929380417,
-              0.002610596129670739
-            ],
-            [
-              0.002619735198095441,
-              0.002626645378768444,
-              0.002627661218866706,
-              0.0026286786887794733
-            ],
-            [
-              0.002624697517603636,
-              0.0026235186960548162,
-              0.0026143568102270365,
-              0.0026065551210194826
-            ],
-            [
-              0.0026023867540061474,
-              0.0026171531062573195,
-              0.002625257708132267,
-              0.0026077190414071083
-            ],
-            [
-              0.0026254267431795597,
-              0.002630934352055192,
-              0.0026402350049465895,
-              0.0026450413279235363
-            ]
-          ],
-          "sampled_paths": 5,
-          "dispersion_is_calibrated_confidence_interval": false,
-          "terminal_median_return_pct": -0.5108182290114671,
-          "bias": "down"
+          "status": "rejected",
+          "reason": "model_generated_invalid_ohlcv",
+          "invalid_paths": 2
         },
         "evaluation": {
           "cutoffs": 3,
           "predicted_candles_per_cutoff": 4,
-          "kronos_close_mae_pct": 0.4668419526959682,
-          "flat_price_close_mae_pct": 0.7299499618399055,
-          "beats_flat_on_this_sample": true,
-          "direction_correct_cutoffs": 2,
+          "kronos_close_mae_pct": 1.0894694629179789,
+          "flat_price_close_mae_pct": 0.671200650856547,
+          "beats_flat_on_this_sample": false,
+          "direction_correct_cutoffs": 0,
           "validation_status": "small_holdout_smoke_test_only",
           "profitable_after_costs": "not_tested"
         }
       },
       "1h": {
         "input_candles": 200,
-        "last_closed_at_utc": "2026-12-18T15:00:00Z",
+        "last_closed_at_utc": "2026-12-18T19:00:00Z",
         "technical": {
-          "last_close": 0.002634,
-          "ema20": 0.0025873083698025852,
-          "ema50": 0.0025254213465416803,
-          "rsi14": 67.14634154956907,
-          "atr14": 3.675779935899879e-05,
-          "macd_histogram": 9.895006125401103e-09,
-          "volume_vs_previous20": 4.010532593668378,
+          "last_close": 0.002747,
+          "ema20": 0.0026223158872295134,
+          "ema50": 0.002549807366473655,
+          "rsi14": 79.85367187544757,
+          "atr14": 4.045207106820155e-05,
+          "macd_histogram": 9.84440277723982e-06,
+          "volume_vs_previous20": 1.478861718661817,
           "trend": "up",
-          "breakout_previous20": false
+          "breakout_previous20": true
         },
         "forecast": {
           "status": "rejected",
           "reason": "model_generated_invalid_ohlcv",
-          "invalid_paths": 4
+          "invalid_paths": 1
         },
         "evaluation": {
           "cutoffs": 3,
           "predicted_candles_per_cutoff": 4,
-          "kronos_close_mae_pct": 0.826649784666085,
-          "flat_price_close_mae_pct": 0.5264374576252201,
+          "kronos_close_mae_pct": 1.1560223683566064,
+          "flat_price_close_mae_pct": 1.006319188872131,
           "beats_flat_on_this_sample": false,
           "direction_correct_cutoffs": 2,
           "validation_status": "small_holdout_smoke_test_only",
@@ -516,110 +516,28 @@
       },
       "4h": {
         "input_candles": 200,
-        "last_closed_at_utc": "2026-12-18T12:00:00Z",
+        "last_closed_at_utc": "2026-12-18T16:00:00Z",
         "technical": {
-          "last_close": 0.002613,
-          "ema20": 0.0024796641526158058,
-          "ema50": 0.0024364269073595102,
-          "rsi14": 65.62961646429865,
-          "atr14": 7.647257752566837e-05,
-          "macd_histogram": 2.15700564444717e-05,
-          "volume_vs_previous20": 0.639971214394155,
+          "last_close": 0.002628,
+          "ema20": 0.0024937913762268812,
+          "ema50": 0.0024439479552817887,
+          "rsi14": 66.6483274745518,
+          "atr14": 7.80102523877897e-05,
+          "macd_histogram": 2.0697094928042825e-05,
+          "volume_vs_previous20": 1.4299618110986934,
           "trend": "up",
           "breakout_previous20": false
         },
         "forecast": {
-          "status": "ok",
-          "future_open_times_utc": [
-            "2026-12-18T12:00:00Z",
-            "2026-12-18T16:00:00Z",
-            "2026-12-18T20:00:00Z",
-            "2026-12-19T00:00:00Z"
-          ],
-          "median_ohlcv": [
-            [
-              0.002594177145510912,
-              0.0026205561589449644,
-              0.002555912360548973,
-              0.0025845379568636417,
-              227971648.0
-            ],
-            [
-              0.0025689955800771713,
-              0.002609318820759654,
-              0.002466304926201701,
-              0.002565400442108512,
-              182829536.0
-            ],
-            [
-              0.002534214174374938,
-              0.002562981564551592,
-              0.002480896655470133,
-              0.0025191218592226505,
-              149057120.0
-            ],
-            [
-              0.002513154875487089,
-              0.002536267973482609,
-              0.0024540196172893047,
-              0.00251157209277153,
-              162756384.0
-            ]
-          ],
-          "close_min": [
-            0.0025409029331058264,
-            0.002458460396155715,
-            0.002461745636537671,
-            0.0024386043660342693
-          ],
-          "close_max": [
-            0.0026430960278958082,
-            0.0026565520092844963,
-            0.0025965275708585978,
-            0.002577792154625058
-          ],
-          "sampled_close_paths": [
-            [
-              0.0025409029331058264,
-              0.002458460396155715,
-              0.0025191218592226505,
-              0.0024794384371489286
-            ],
-            [
-              0.0025845379568636417,
-              0.0025237661320716143,
-              0.002529066987335682,
-              0.002541081514209509
-            ],
-            [
-              0.0025977790355682373,
-              0.002640560269355774,
-              0.0025154915638267994,
-              0.0024386043660342693
-            ],
-            [
-              0.0026430960278958082,
-              0.0026565520092844963,
-              0.0025965275708585978,
-              0.002577792154625058
-            ],
-            [
-              0.002545113442465663,
-              0.002565400442108512,
-              0.002461745636537671,
-              0.00251157209277153
-            ]
-          ],
-          "sampled_paths": 5,
-          "dispersion_is_calibrated_confidence_interval": false,
-          "terminal_median_return_pct": -3.8816650297921806,
-          "bias": "down"
+          "status": "rejected",
+          "reason": "model_generated_invalid_ohlcv",
+          "invalid_paths": 1
         },
         "evaluation": {
           "cutoffs": 3,
           "predicted_candles_per_cutoff": 4,
-          "kronos_close_mae_pct": 3.361784041231946,
-          "flat_price_close_mae_pct": 1.9615082331354494,
+          "kronos_close_mae_pct": 4.660615667375895,
+          "flat_price_close_mae_pct": 3.6761175843105085,
           "beats_flat_on_this_sample": false,
           "direction_correct_cutoffs": 1,
           "validation_status": "small_holdout_smoke_test_only",
@@ -629,5 +547,5 @@
     }
   },
   "automatic_trading": false,
-  "runtime_seconds": 6.34
+  "runtime_seconds": 8.87
 }
