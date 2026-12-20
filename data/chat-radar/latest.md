@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-19T22:02:59.837555+00:00
+Updated UTC: 2026-12-20T00:52:48.934977+00:00
 Status: ok | Source: binance_spot | analyzed: 99/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| EIGENUSDT | 100 | ENTRY_CANDIDATE | 0.0839 | 0.0791 | 0.0935 | 66.4 | 1.58 |
-| NEARUSDT | 85 | ENTRY_CANDIDATE | 2.431 | 2.332 | 2.629 | 75.7 | 2.57 |
-| PUMPUSDT | 85 | WATCH | 0.002923 | 0.002854 | 0.003061 | 66.4 | 0.9 |
-| TIAUSDT | 85 | ENTRY_CANDIDATE | 0.258 | 0.2518 | 0.2704 | 69.6 | 6.4 |
-| MARSCOINUSDT | 75 | WATCH | 0.0433 | 0.0415 | 0.0469 | 61.3 | 6.79 |
-| SOLUSDT | 70 | WATCH | 60.42 | 59.15 | 62.96 | 79.1 | 0.61 |
-| ONDOUSDT | 70 | WATCH | 0.223 | 0.2184 | 0.2322 | 70.9 | 1.97 |
-| DASHUSDT | 70 | WATCH | 29.49 | 28.83 | 30.81 | 81.7 | 0.91 |
-| PENDLEUSDT | 68 | WATCH | 0.964 | 0.927 | 1.038 | 60.0 | 1.45 |
-| ENAUSDT | 60 | WATCH | 0.1383 | 0.1241 | 0.1667 | 85.1 | 4.29 |
-| VIRTUALUSDT | 60 | WATCH | 0.3224 | 0.3128 | 0.3416 | 57.2 | 0.94 |
-| XPLUSDT | 60 | WATCH | 0.0264 | 0.02537 | 0.02846 | 70.9 | 6.58 |
-| WLFIUSDT | 60 | WATCH | 0.0071 | 0.0069 | 0.0075 | 50.0 | 0.24 |
-| 币安人生USDT | 60 | WATCH | 0.4891 | 0.4866 | 0.4941 | 53.1 | 0.32 |
-| IQUSDT | 60 | WATCH | 0.000608 | 0.000586 | 0.000652 | 60.5 | 0.42 |
-| SHELLUSDT | 60 | WATCH | 0.03227 | 0.03051 | 0.03579 | 63.7 | 0.48 |
-| VETUSDT | 60 | WATCH | 0.004497 | 0.004377 | 0.004737 | 54.6 | 1.01 |
-| FETUSDT | 53 | AVOID | - | - | - | 62.7 | 1.32 |
-| GRAMUSDT | 53 | AVOID | - | - | - | 72.7 | 1.28 |
-| ICPUSDT | 53 | AVOID | - | - | - | 88.1 | 1.44 |
+| DOTUSDT | 85 | WATCH | 0.6 | 0.589 | 0.622 | 63.2 | 0.76 |
+| AEROUSDT | 78 | ENTRY_CANDIDATE | 0.4173 | 0.3966 | 0.4587 | 74.9 | 1.36 |
+| WLDUSDT | 75 | WATCH | 0.2629 | 0.2577 | 0.2733 | 55.1 | 2.82 |
+| BARDUSDT | 75 | WATCH | 0.097 | 0.0807 | 0.1296 | 59.4 | 1.97 |
+| ZROUSDT | 75 | WATCH | 0.725 | 0.709 | 0.757 | 54.5 | 2.13 |
+| XLMUSDT | 70 | WATCH | 0.1211 | 0.1183 | 0.1267 | 72.5 | 0.58 |
+| DASHUSDT | 70 | WATCH | 29.68 | 29.01 | 31.02 | 71.6 | 0.96 |
+| ONDOUSDT | 68 | WATCH | 0.2235 | 0.2196 | 0.2313 | 60.3 | 1.29 |
+| RLUSDUSDT | 65 | WATCH | 1.0008 | 1.0006 | 1.0012 | 60.0 | 53.26 |
+| UNIUSDT | 65 | WATCH | 4.548 | 4.457 | 4.73 | 59.9 | 2.17 |
+| ETHUSDT | 60 | WATCH | 1564.79 | 1540.28 | 1613.81 | 60.5 | 0.58 |
+| ENAUSDT | 60 | WATCH | 0.1336 | 0.1265 | 0.1478 | 52.3 | 0.53 |
+| HYPEUSDT | 60 | WATCH | 66.99 | 65.76 | 69.45 | 59.4 | 0.86 |
+| NEARUSDT | 60 | WATCH | 2.44 | 2.375 | 2.57 | 66.3 | 0.89 |
+| TAOUSDT | 60 | WATCH | 179.2 | 176 | 185.6 | 56.4 | 0.28 |
+| FETUSDT | 60 | WATCH | 0.0902 | 0.088 | 0.0946 | 56.1 | 0.92 |
+| VIRTUALUSDT | 60 | WATCH | 0.3232 | 0.3128 | 0.344 | 65.4 | 0.47 |
+| PUMPUSDT | 60 | WATCH | 0.002925 | 0.002859 | 0.003057 | 59.8 | 0.62 |
+| AAVEUSDT | 60 | WATCH | 96.72 | 95.2 | 99.76 | 61.8 | 0.59 |
+| HBARUSDT | 60 | WATCH | 0.04863 | 0.04811 | 0.04967 | 53.8 | 0.72 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
