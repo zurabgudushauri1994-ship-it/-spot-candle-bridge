@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-20T00:52:48.934977+00:00
+Updated UTC: 2026-12-20T06:12:29.744640+00:00
 Status: ok | Source: binance_spot | analyzed: 99/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| DOTUSDT | 85 | WATCH | 0.6 | 0.589 | 0.622 | 63.2 | 0.76 |
-| AEROUSDT | 78 | ENTRY_CANDIDATE | 0.4173 | 0.3966 | 0.4587 | 74.9 | 1.36 |
-| WLDUSDT | 75 | WATCH | 0.2629 | 0.2577 | 0.2733 | 55.1 | 2.82 |
-| BARDUSDT | 75 | WATCH | 0.097 | 0.0807 | 0.1296 | 59.4 | 1.97 |
-| ZROUSDT | 75 | WATCH | 0.725 | 0.709 | 0.757 | 54.5 | 2.13 |
-| XLMUSDT | 70 | WATCH | 0.1211 | 0.1183 | 0.1267 | 72.5 | 0.58 |
-| DASHUSDT | 70 | WATCH | 29.68 | 29.01 | 31.02 | 71.6 | 0.96 |
-| ONDOUSDT | 68 | WATCH | 0.2235 | 0.2196 | 0.2313 | 60.3 | 1.29 |
-| RLUSDUSDT | 65 | WATCH | 1.0008 | 1.0006 | 1.0012 | 60.0 | 53.26 |
-| UNIUSDT | 65 | WATCH | 4.548 | 4.457 | 4.73 | 59.9 | 2.17 |
-| ETHUSDT | 60 | WATCH | 1564.79 | 1540.28 | 1613.81 | 60.5 | 0.58 |
-| ENAUSDT | 60 | WATCH | 0.1336 | 0.1265 | 0.1478 | 52.3 | 0.53 |
-| HYPEUSDT | 60 | WATCH | 66.99 | 65.76 | 69.45 | 59.4 | 0.86 |
-| NEARUSDT | 60 | WATCH | 2.44 | 2.375 | 2.57 | 66.3 | 0.89 |
-| TAOUSDT | 60 | WATCH | 179.2 | 176 | 185.6 | 56.4 | 0.28 |
-| FETUSDT | 60 | WATCH | 0.0902 | 0.088 | 0.0946 | 56.1 | 0.92 |
-| VIRTUALUSDT | 60 | WATCH | 0.3232 | 0.3128 | 0.344 | 65.4 | 0.47 |
-| PUMPUSDT | 60 | WATCH | 0.002925 | 0.002859 | 0.003057 | 59.8 | 0.62 |
-| AAVEUSDT | 60 | WATCH | 96.72 | 95.2 | 99.76 | 61.8 | 0.59 |
-| HBARUSDT | 60 | WATCH | 0.04863 | 0.04811 | 0.04967 | 53.8 | 0.72 |
+| EIGENUSDT | 100 | ENTRY_CANDIDATE | 0.0873 | 0.0813 | 0.0993 | 68.4 | 3.68 |
+| STRKUSDT | 85 | ENTRY_CANDIDATE | 0.04762 | 0.04388 | 0.0551 | 86.8 | 3.09 |
+| ARUSDT | 75 | WATCH | 2.194 | 2.109 | 2.364 | 69.1 | 1.7 |
+| MORPHOUSDT | 60 | WATCH | 1.738 | 1.703 | 1.808 | 64.6 | 0.62 |
+| AEROUSDT | 60 | WATCH | 0.4174 | 0.4087 | 0.4348 | 55.5 | 0.63 |
+| NIGHTUSDT | 60 | WATCH | 0.03896 | 0.0381 | 0.04068 | 54.2 | 2.87 |
+| NOTUSDT | 60 | WATCH | 0.000297 | 0.000281 | 0.000329 | 76.0 | 3.47 |
+| ARBUSDT | 50 | AVOID | - | - | - | 62.5 | 0.72 |
+| HBARUSDT | 50 | AVOID | - | - | - | 54.4 | 31.13 |
+| EGLDUSDT | 50 | AVOID | - | - | - | 68.0 | 0.56 |
+| QNTUSDT | 50 | AVOID | - | - | - | 69.8 | 0.32 |
+| GALAUSDT | 50 | AVOID | - | - | - | 53.9 | 0.54 |
+| TRXUSDT | 45 | AVOID | - | - | - | 65.6 | 0.37 |
+| BCHUSDT | 45 | AVOID | - | - | - | 69.0 | 0.32 |
+| FDUSDUSDT | 45 | AVOID | - | - | - | 50.0 | 0.85 |
+| FRAXUSDT | 45 | AVOID | - | - | - | 46.7 | 0.28 |
+| NVDABUSDT | 45 | AVOID | - | - | - | 57.7 | 0.39 |
+| ALLOUSDT | 45 | AVOID | - | - | - | 41.8 | 0.98 |
+| ALGOUSDT | 45 | AVOID | - | - | - | 59.7 | 0.55 |
+| VETUSDT | 43 | AVOID | - | - | - | 58.5 | 1.44 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
