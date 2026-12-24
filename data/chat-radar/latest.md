@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-23T21:54:32.242557+00:00
+Updated UTC: 2026-12-24T02:30:37.435881+00:00
 Status: ok | Source: binance_spot | analyzed: 99/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| OPUSDT | 75 | WATCH | 0.0641 | 0.0621 | 0.0681 | 63.2 | 1.96 |
-| TQQQBUSDT | 70 | WATCH | 54.04 | 52.44 | 57.24 | 85.7 | 0.34 |
-| NVDABUSDT | 68 | WATCH | 140.88 | 135.63 | 151.38 | 67.1 | 1.26 |
-| MMTUSDT | 68 | WATCH | 0.1483 | 0.144 | 0.1569 | 65.9 | 1.47 |
-| TAOUSDT | 65 | WATCH | 168.3 | 163.4 | 178.1 | 64.4 | 1.85 |
-| AVAXUSDT | 65 | WATCH | 5.785 | 5.672 | 6.011 | 63.5 | 2.47 |
-| HOMEUSDT | 60 | WATCH | 0.00829 | 0.00783 | 0.00921 | 64.0 | 0.38 |
-| XPLUSDT | 60 | WATCH | 0.02495 | 0.02395 | 0.02695 | 67.5 | 0.6 |
-| USDEUSDT | 60 | WATCH | 1.0009 | 1.0006 | 1.0015 | 50.0 | 0.08 |
-| TLMUSDT | 60 | WATCH | 0.000801 | 0.000691 | 0.001021 | 53.8 | 0.37 |
-| ARKUSDT | 60 | WATCH | 0.1259 | 0.1234 | 0.1309 | 56.7 | 0.33 |
-| USDCUSDT | 50 | AVOID | - | - | - | 69.6 | 0.7 |
-| ETHUSDT | 50 | AVOID | - | - | - | 61.0 | 0.31 |
-| BNBUSDT | 50 | AVOID | - | - | - | 60.2 | 0.66 |
-| DOGEUSDT | 50 | AVOID | - | - | - | 61.5 | 0.87 |
-| TRXUSDT | 50 | AVOID | - | - | - | 53.6 | 0.11 |
-| DIAUSDT | 50 | AVOID | - | - | - | 68.5 | 0.27 |
-| PUMPUSDT | 50 | AVOID | - | - | - | 59.7 | 0.42 |
-| SKYUSDT | 50 | AVOID | - | - | - | 64.4 | 0.2 |
-| ALGOUSDT | 50 | AVOID | - | - | - | 66.7 | 0.27 |
+| MSTRBUSDT | 75 | WATCH | 61.61 | 61.01 | 62.81 | 52.7 | 2.06 |
+| RVNUSDT | 75 | WATCH | 0.000599 | 0.000575 | 0.000647 | 62.7 | 4.11 |
+| WBTCUSDT | 75 | WATCH | 47245.18 | 46892.83 | 47949.88 | 60.6 | 2.02 |
+| ETHUSDT | 68 | WATCH | 1532.67 | 1512.5 | 1573.01 | 65.2 | 1.18 |
+| BNBUSDT | 68 | WATCH | 453.8 | 451.91429 | 457.57143 | 50.7 | 1.32 |
+| BCHUSDT | 68 | WATCH | 183.5 | 181.4 | 187.7 | 64.1 | 1.29 |
+| PAXGUSDT | 65 | WATCH | 3606.4 | 3586.5 | 3646.2 | 56.7 | 4.62 |
+| MEMEUSDT | 65 | WATCH | 0.000374 | 0.000364 | 0.000394 | 61.3 | 7.01 |
+| RENDERUSDT | 65 | WATCH | 1.03 | 1.017 | 1.056 | 56.3 | 4.44 |
+| SOLUSDT | 60 | WATCH | 59.16 | 58.62 | 60.24 | 57.6 | 0.72 |
+| BTCUSDT | 60 | WATCH | 47183.44 | 46859.03 | 47832.26 | 55.7 | 1.09 |
+| HYPEUSDT | 60 | WATCH | 68.48 | 67.33 | 70.78 | 67.2 | 0.86 |
+| UUSDT | 60 | WATCH | 1.0007 | 1.00046 | 1.00118 | 66.7 | 0.49 |
+| DOGEUSDT | 60 | WATCH | 0.04978 | 0.04924 | 0.05086 | 57.8 | 0.54 |
+| TRXUSDT | 60 | WATCH | 0.2849 | 0.2838 | 0.2871 | 56.2 | 1.08 |
+| TAOUSDT | 60 | WATCH | 170.3 | 167.7 | 175.5 | 66.0 | 0.36 |
+| ADAUSDT | 60 | WATCH | 0.1277 | 0.1263 | 0.1305 | 55.6 | 0.28 |
+| UNIUSDT | 60 | WATCH | 4.419 | 4.318 | 4.621 | 80.0 | 1.65 |
+| SPCXBUSDT | 60 | WATCH | 155.94 | 154.8 | 158.22 | 54.5 | 0.25 |
+| LINKUSDT | 60 | WATCH | 7.79 | 7.649 | 8.072 | 78.3 | 1.68 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
