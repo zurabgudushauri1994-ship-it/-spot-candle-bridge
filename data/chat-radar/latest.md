@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-26T14:51:58.457084+00:00
+Updated UTC: 2026-12-26T19:17:00.205441+00:00
 Status: ok | Source: binance_spot | analyzed: 98/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| MONUSDT | 85 | ENTRY_CANDIDATE | 0.008912 | 0.008655 | 0.009426 | 62.0 | 3.37 |
-| CRCLBUSDT | 65 | WATCH | 47.94 | 47.32 | 49.18 | 61.8 | 1.61 |
-| USD1USDT | 60 | WATCH | 1.00012 | 0.99979 | 1.00078 | 76.9 | 0.63 |
-| EURUSDT | 60 | WATCH | 1.0708 | 1.07 | 1.0724 | 50.0 | 0.56 |
-| COWUSDT | 60 | WATCH | 0.1266 | 0.1126 | 0.1546 | 91.4 | 193.15 |
-| PAXGUSDT | 60 | WATCH | 3615.99 | 3613.5 | 3620.97 | 53.4 | 0.02 |
-| ZECUSDT | 50 | AVOID | - | - | - | 50.8 | 1.06 |
-| ETHUSDT | 50 | AVOID | - | - | - | 53.3 | 1.07 |
-| BNBUSDT | 50 | AVOID | - | - | - | 50.0 | 0.49 |
-| HYPEUSDT | 50 | AVOID | - | - | - | 62.6 | 0.81 |
-| TAOUSDT | 50 | AVOID | - | - | - | 67.8 | 1.11 |
-| CHIPUSDT | 50 | AVOID | - | - | - | 65.6 | 0.86 |
-| PIXELUSDT | 50 | AVOID | - | - | - | 50.0 | 2.07 |
-| CRVUSDT | 50 | AVOID | - | - | - | 68.8 | 0.93 |
-| MAGICUSDT | 45 | AVOID | - | - | - | 40.0 | 0.43 |
-| XAUTUSDT | 45 | AVOID | - | - | - | 70.6 | 0.95 |
-| SUPERUSDT | 43 | AVOID | - | - | - | 63.2 | 1.38 |
-| NVDABUSDT | 43 | AVOID | - | - | - | 44.4 | 1.41 |
-| GRAMUSDT | 40 | AVOID | - | - | - | 58.3 | 0.98 |
-| BTCUSDT | 35 | AVOID | - | - | - | 51.0 | 0.52 |
+| TAOUSDT | 85 | ENTRY_CANDIDATE | 184.2 | 177.1 | 198.4 | 79.1 | 3.32 |
+| XAUTUSDT | 75 | WATCH | 3626.64 | 3624.9 | 3630.12 | 61.8 | 1.92 |
+| ATUSDT | 68 | WATCH | 0.0531 | 0.0498 | 0.0597 | 65.2 | 1.35 |
+| UUSDT | 60 | WATCH | 1.00087 | 1.0005 | 1.00161 | 68.6 | 0.21 |
+| ORCAUSDT | 60 | WATCH | 1.079 | 1.039 | 1.159 | 64.6 | 0.34 |
+| DYMUSDT | 60 | WATCH | 0.01026 | 0.00789 | 0.015 | 67.7 | 0.47 |
+| PUMPUSDT | 60 | WATCH | 0.003091 | 0.003018 | 0.003237 | 55.7 | 1.89 |
+| COWUSDT | 60 | WATCH | 0.115 | 0.1115 | 0.122 | 63.4 | 0.15 |
+| GRAMUSDT | 60 | WATCH | 0.742 | 0.728 | 0.77 | 70.8 | 0.64 |
+| TOWNSUSDT | 60 | WATCH | 0.000667 | 0.000647 | 0.000707 | 54.1 | 0.24 |
+| SKYUSDT | 60 | WATCH | 0.04403 | 0.04349 | 0.04511 | 58.3 | 1.11 |
+| SHIBUSDT | 55 | WATCH | 3.18e-06 | 3.14e-06 | 3.26e-06 | 63.6 | 2.24 |
+| BTCUSDT | 50 | AVOID | - | - | - | 58.7 | 1.07 |
+| ETHUSDT | 50 | AVOID | - | - | - | 60.4 | 1.8 |
+| BNBUSDT | 50 | AVOID | - | - | - | 54.0 | 0.79 |
+| XRPUSDT | 50 | AVOID | - | - | - | 53.7 | 2.89 |
+| HYPEUSDT | 50 | AVOID | - | - | - | 52.4 | 1.05 |
+| UNIUSDT | 50 | AVOID | - | - | - | 64.9 | 1.01 |
+| AAVEUSDT | 50 | AVOID | - | - | - | 59.2 | 0.96 |
+| MSTRBUSDT | 50 | AVOID | - | - | - | 61.0 | 0.92 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
