@@ -1,30 +1,30 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-26T01:45:47.973469+00:00
-Status: ok | Source: binance_spot | analyzed: 99/100
+Updated UTC: 2026-12-26T07:52:28.825751+00:00
+Status: ok | Source: binance_spot | analyzed: 98/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| QNTUSDT | 100 | ENTRY_CANDIDATE | 121.9 | 119.44 | 126.82 | 59.9 | 2.86 |
-| FDUSDUSDT | 85 | WATCH | 0.9987 | 0.9981 | 0.9999 | 62.5 | 0.53 |
-| REDUSDT | 75 | WATCH | 0.084 | 0.08264 | 0.08672 | 52.7 | 2.87 |
-| STRKUSDT | 68 | WATCH | 0.06295 | 0.06139 | 0.06607 | 57.8 | 1.31 |
-| ARBUSDT | 68 | WATCH | 0.1093 | 0.106 | 0.1159 | 59.3 | 1.17 |
-| MSTRBUSDT | 68 | WATCH | 66.69 | 65.32 | 69.43 | 51.0 | 1.26 |
-| XUSDUSDT | 65 | WATCH | 1.0007 | 1.0006 | 1.0009 | 57.1 | 5.43 |
-| TRUMPUSDT | 65 | WATCH | 0.776 | 0.757 | 0.814 | 56.2 | 1.67 |
-| TIAUSDT | 65 | WATCH | 0.251 | 0.2444 | 0.2642 | 57.1 | 1.95 |
-| CHIPUSDT | 65 | WATCH | 0.01934 | 0.01904 | 0.01994 | 57.1 | 3.81 |
-| USD1USDT | 60 | WATCH | 0.99993 | 0.9998 | 1.00019 | 58.7 | 0.17 |
-| UUSDT | 60 | WATCH | 1.00065 | 1.0005 | 1.00095 | 60.0 | 0.47 |
-| NEARUSDT | 60 | WATCH | 2.279 | 2.214 | 2.409 | 59.5 | 0.6 |
-| UNIUSDT | 60 | WATCH | 4.505 | 4.407 | 4.701 | 55.5 | 0.48 |
-| SUIUSDT | 60 | WATCH | 0.5901 | 0.5781 | 0.6141 | 53.0 | 0.32 |
-| LTCUSDT | 60 | WATCH | 42.31 | 41.37 | 44.19 | 52.6 | 0.28 |
-| TAOUSDT | 60 | WATCH | 178.9 | 168.8 | 199.1 | 80.5 | 4.96 |
-| AEROUSDT | 60 | WATCH | 0.4192 | 0.4077 | 0.4422 | 55.2 | 0.24 |
-| DASHUSDT | 60 | WATCH | 30.5 | 29.74 | 32.02 | 55.3 | 0.7 |
-| RWUSDUSDT | 60 | WATCH | 0.9999 | 0.99957857 | 1.0005429 | 53.8 | 0.13 |
+| MOVEUSDT | 60 | WATCH | 0.005163 | 0.004672 | 0.006145 | 52.8 | 0.58 |
+| ZKCUSDT | 60 | WATCH | 0.02115 | 0.01875 | 0.02595 | 79.9 | 2.57 |
+| EURUSDT | 60 | WATCH | 1.0704 | 1.07 | 1.0712 | 55.6 | 0.44 |
+| HOMEUSDT | 50 | AVOID | - | - | - | 61.0 | 3.82 |
+| ORCAUSDT | 50 | AVOID | - | - | - | 59.8 | 0.48 |
+| MEUSDT | 50 | AVOID | - | - | - | 62.9 | 0.34 |
+| FOGOUSDT | 50 | AVOID | - | - | - | 64.5 | 0.81 |
+| PIXELUSDT | 50 | AVOID | - | - | - | 53.8 | 0.04 |
+| XAUTUSDT | 45 | AVOID | - | - | - | 81.5 | 0.18 |
+| TOWNSUSDT | 45 | AVOID | - | - | - | 46.4 | 0.47 |
+| SPCXBUSDT | 45 | AVOID | - | - | - | 77.3 | 0.82 |
+| USDCUSDT | 43 | AVOID | - | - | - | 70.8 | 1.3 |
+| MMTUSDT | 40 | AVOID | - | - | - | 56.0 | 2.77 |
+| ETHUSDT | 35 | AVOID | - | - | - | 52.4 | 0.43 |
+| BTCUSDT | 35 | AVOID | - | - | - | 59.2 | 0.4 |
+| USD1USDT | 35 | AVOID | - | - | - | 46.4 | 1.69 |
+| XRPUSDT | 35 | AVOID | - | - | - | 61.0 | 0.41 |
+| NEARUSDT | 35 | AVOID | - | - | - | 44.3 | 2.67 |
+| WLDUSDT | 35 | AVOID | - | - | - | 49.1 | 0.54 |
+| PUMPUSDT | 35 | AVOID | - | - | - | 34.7 | 2.45 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
-Errors: 2
+Errors: 3
