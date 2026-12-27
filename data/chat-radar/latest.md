@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-27T09:24:27.987596+00:00
+Updated UTC: 2026-12-27T16:36:33.666657+00:00
 Status: ok | Source: binance_spot | analyzed: 97/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| IDUSDT | 100 | ENTRY_CANDIDATE | 0.022 | 0.0202 | 0.0256 | 68.4 | 5.81 |
-| HBARUSDT | 90 | WATCH | 0.04692 | 0.04598 | 0.0488 | 69.5 | 1.79 |
-| ZECUSDT | 75 | WATCH | 814.9 | 805 | 834.7 | 60.9 | 1.6 |
-| TRXUSDT | 75 | WATCH | 0.2869 | 0.2865 | 0.2877 | 66.7 | 2.06 |
-| LTCUSDT | 75 | WATCH | 42.25 | 41.66 | 43.43 | 77.5 | 2.74 |
-| PIXELUSDT | 75 | WATCH | 0.00272 | 0.00256 | 0.00304 | 65.8 | 2.38 |
-| FILUSDT | 68 | WATCH | 0.4448 | 0.434 | 0.4664 | 78.0 | 1.41 |
-| BCHUSDT | 65 | WATCH | 187.1 | 185.5 | 190.3 | 69.7 | 1.79 |
-| DASHUSDT | 65 | WATCH | 30.18 | 29.72 | 31.1 | 69.2 | 7.08 |
-| UNIUSDT | 60 | WATCH | 4.716 | 4.468 | 5.212 | 82.3 | 2.4 |
-| ENAUSDT | 60 | WATCH | 0.1307 | 0.1273 | 0.1375 | 70.2 | 3.25 |
-| LINKUSDT | 60 | WATCH | 7.891 | 7.767 | 8.139 | 79.8 | 1.63 |
-| CFGUSDT | 60 | WATCH | 0.0619 | 0.0602 | 0.0653 | 67.6 | 0.54 |
-| NVDABUSDT | 60 | WATCH | 141.61 | 141.06 | 142.71 | 73.9 | 1.86 |
-| MIRAUSDT | 60 | WATCH | 0.02595 | 0.0255 | 0.02685 | 65.4 | 0.05 |
-| STRAXUSDT | 60 | WATCH | 0.00579 | 0.00573 | 0.00591 | 53.3 | 0.09 |
-| SAHARAUSDT | 58 | WATCH | 0.00454 | 0.00411 | 0.0054 | 66.4 | 1.36 |
-| SOXLBUSDT | 55 | WATCH | 38.13 | 37.96 | 38.47 | 64.1 | 3.71 |
-| ZKCUSDT | 53 | AVOID | - | - | - | 76.9 | 1.3 |
-| XRPUSDT | 50 | AVOID | - | - | - | 64.2 | 1.07 |
+| CRCLBUSDT | 75 | WATCH | 48.32 | 47.61 | 49.74 | 52.8 | 1.93 |
+| ENAUSDT | 68 | WATCH | 0.1301 | 0.1271 | 0.1361 | 51.4 | 1.4 |
+| AEROUSDT | 68 | WATCH | 0.4146 | 0.4091 | 0.4256 | 53.2 | 1.36 |
+| BCHUSDT | 65 | WATCH | 187.7 | 183.9 | 195.3 | 54.7 | 1.78 |
+| PUMPUSDT | 60 | WATCH | 0.003275 | 0.003103 | 0.003619 | 71.0 | 1.71 |
+| CFGUSDT | 60 | WATCH | 0.0611 | 0.0599 | 0.0635 | 53.1 | 0.37 |
+| THEUSDT | 60 | WATCH | 0.0242 | 0.0201 | 0.0324 | 97.6 | 114.9 |
+| NIGHTUSDT | 60 | WATCH | 0.03921 | 0.03835 | 0.04093 | 59.9 | 1.14 |
+| 牛来USDT | 60 | WATCH | 0.03716 | 0.03461 | 0.04226 | 75.1 | 1.87 |
+| ALLOUSDT | 60 | WATCH | 0.1813 | 0.1766 | 0.1907 | 61.4 | 1.09 |
+| SOLUSDT | 58 | WATCH | 60.56 | 59.68 | 62.32 | 52.0 | 1.19 |
+| ZROUSDT | 58 | WATCH | 0.62 | 0.603 | 0.654 | 51.3 | 1.49 |
+| BTCUSDT | 50 | AVOID | - | - | - | 51.7 | 0.88 |
+| RWUSDUSDT | 50 | AVOID | - | - | - | 50.0 | 0.54 |
+| CATIUSDT | 50 | AVOID | - | - | - | 57.0 | 0.96 |
+| NVDABUSDT | 50 | AVOID | - | - | - | 55.8 | 0.46 |
+| HBARUSDT | 50 | AVOID | - | - | - | 55.1 | 0.52 |
+| ICPUSDT | 50 | AVOID | - | - | - | 50.0 | 0.77 |
+| MSTRBUSDT | 50 | AVOID | - | - | - | 51.7 | 0.94 |
+| BARUSDT | 50 | AVOID | - | - | - | 57.1 | 0.49 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
