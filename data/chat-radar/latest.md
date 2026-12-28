@@ -1,30 +1,30 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-28T00:58:00.211436+00:00
-Status: ok | Source: binance_spot | analyzed: 98/100
+Updated UTC: 2026-12-28T07:59:35.154128+00:00
+Status: ok | Source: binance_spot | analyzed: 97/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| SAHARAUSDT | 75 | WATCH | 0.00467 | 0.00423 | 0.00555 | 61.3 | 4.29 |
-| BELUSDT | 60 | WATCH | 0.0875 | 0.0777 | 0.1071 | 79.5 | 3.4 |
-| IDUSDT | 50 | AVOID | - | - | - | 62.5 | 3.89 |
-| HOMEUSDT | 45 | AVOID | - | - | - | 45.3 | 0.35 |
-| HOLOUSDT | 43 | AVOID | - | - | - | 51.9 | 1.29 |
-| UUSDT | 40 | AVOID | - | - | - | 58.3 | 1.89 |
-| VTHOUSDT | 40 | AVOID | - | - | - | 83.6 | 3.29 |
-| INITUSDT | 40 | AVOID | - | - | - | 64.6 | 0.41 |
-| USDEUSDT | 40 | AVOID | - | - | - | 50.0 | 2.09 |
-| SNDKBUSDT | 40 | AVOID | - | - | - | 48.3 | 1.59 |
-| RWUSDUSDT | 35 | AVOID | - | - | - | 100 | 1368.48 |
-| THEUSDT | 35 | AVOID | - | - | - | 48.3 | 0.72 |
-| NVDABUSDT | 35 | AVOID | - | - | - | 50.4 | 0.56 |
-| DYMUSDT | 35 | AVOID | - | - | - | 38.9 | 1.84 |
-| ZILUSDT | 35 | AVOID | - | - | - | 45.8 | 0.21 |
-| BIOUSDT | 35 | AVOID | - | - | - | 48.3 | 1.03 |
-| PSGUSDT | 35 | AVOID | - | - | - | 52.6 | 0.27 |
-| BEAMXUSDT | 35 | AVOID | - | - | - | 52.1 | 0.89 |
-| CFGUSDT | 35 | AVOID | - | - | - | 35.5 | 2.24 |
-| SOXSBUSDT | 35 | AVOID | - | - | - | 53.2 | 0.69 |
+| USDCUSDT | 68 | WATCH | 1.00076 | 1.00054 | 1.0012 | 53.8 | 1.47 |
+| DYMUSDT | 60 | WATCH | 0.00924 | 0.00852 | 0.01068 | 77.1 | 8.78 |
+| SOXSBUSDT | 60 | WATCH | 40.41 | 38.47 | 44.29 | 80.0 | 2.53 |
+| SAHARAUSDT | 58 | WATCH | 0.00459 | 0.00429 | 0.00519 | 57.9 | 1.21 |
+| USD1USDT | 50 | AVOID | - | - | - | 70.0 | 1.14 |
+| RLUSDUSDT | 50 | AVOID | - | - | - | 50.0 | 2.16 |
+| XUSDUSDT | 50 | AVOID | - | - | - | 66.7 | 0.0 |
+| USDEUSDT | 50 | AVOID | - | - | - | 50.0 | 0.0 |
+| BANKUSDT | 50 | AVOID | - | - | - | 59.1 | 0.97 |
+| RUNEUSDT | 50 | AVOID | - | - | - | 59.1 | 32.17 |
+| ZILUSDT | 45 | AVOID | - | - | - | 51.4 | 0.84 |
+| PEPEUSDT | 40 | AVOID | - | - | - | 61.5 | 1.75 |
+| EURUSDT | 40 | AVOID | - | - | - | 53.1 | 2.63 |
+| INITUSDT | 40 | AVOID | - | - | - | 52.0 | 0.52 |
+| THEUSDT | 35 | AVOID | - | - | - | 48.8 | 0.21 |
+| UUSDT | 33 | AVOID | - | - | - | 69.0 | 1.42 |
+| GRAMUSDT | 30 | AVOID | - | - | - | 53.3 | 3.51 |
+| BELUSDT | 30 | AVOID | - | - | - | 27.3 | 0.27 |
+| TAOUSDT | 25 | AVOID | - | - | - | 17.5 | 1.6 |
+| TRXUSDT | 25 | AVOID | - | - | - | 25.0 | 1.74 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
-Errors: 3
+Errors: 4
