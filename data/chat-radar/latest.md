@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-29T02:20:43.098371+00:00
+Updated UTC: 2026-12-29T09:51:03.593231+00:00
 Status: ok | Source: binance_spot | analyzed: 99/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| BANANAUSDT | 85 | WATCH | 2.653 | 2.497 | 2.965 | 66.2 | 0.65 |
-| NVDABUSDT | 75 | WATCH | 142.11 | 141.33 | 143.67 | 60.3 | 3.53 |
-| SNDKBUSDT | 68 | WATCH | 87.9 | 87.07 | 89.56 | 57.2 | 1.45 |
-| MONUSDT | 68 | WATCH | 0.009189 | 0.009077 | 0.009413 | 54.7 | 1.22 |
-| ANTBUSDT | 65 | WATCH | 155.06 | 154.27 | 156.64 | 53.8 | 2.81 |
-| USDCUSDT | 60 | WATCH | 1.0009 | 1.00074 | 1.00122 | 62.2 | 0.76 |
-| PUMPUSDT | 60 | WATCH | 0.003545 | 0.003377 | 0.003881 | 60.4 | 0.51 |
-| BANKUSDT | 60 | WATCH | 0.0187 | 0.0173 | 0.0215 | 52.0 | 0.63 |
-| SPCXBUSDT | 60 | WATCH | 154.69 | 154.27 | 155.53 | 55.7 | 0.6 |
-| MEMEUSDT | 60 | WATCH | 0.000377 | 0.000369 | 0.000393 | 64.3 | 0.9 |
-| QNTUSDT | 60 | WATCH | 118.21 | 114.64 | 125.35 | 69.2 | 0.35 |
-| SNXXBUSDT | 58 | WATCH | 14.96 | 14.72 | 15.44 | 53.4 | 1.18 |
-| ENAUSDT | 55 | WATCH | 0.1248 | 0.1212 | 0.132 | 65.5 | 2.42 |
-| XLMUSDT | 55 | WATCH | 0.1111 | 0.1101 | 0.1131 | 53.3 | 2.26 |
-| FETUSDT | 55 | WATCH | 0.0753 | 0.0732 | 0.0795 | 61.0 | 1.73 |
-| ALGOUSDT | 53 | AVOID | - | - | - | 76.0 | 1.17 |
-| EWYBUSDT | 53 | AVOID | - | - | - | 70.1 | 1.25 |
-| SOLUSDT | 50 | AVOID | - | - | - | 58.4 | 0.84 |
-| ZECUSDT | 50 | AVOID | - | - | - | 59.8 | 0.69 |
-| RLUSDUSDT | 50 | AVOID | - | - | - | 60.0 | 0.03 |
+| USD1USDT | 85 | WATCH | 1.00041 | 1.00015 | 1.00093 | 64.7 | 0.43 |
+| TRXUSDT | 68 | WATCH | 0.2866 | 0.2853 | 0.2892 | 50.0 | 1.33 |
+| MEMEUSDT | 60 | WATCH | 0.000421 | 0.000384 | 0.000495 | 67.9 | 1.04 |
+| MMTUSDT | 60 | WATCH | 0.1457 | 0.1402 | 0.1567 | 48.0 | 0.78 |
+| HYPERUSDT | 60 | WATCH | 0.0362 | 0.0345 | 0.0396 | 68.0 | 0.71 |
+| ONGUSDT | 60 | WATCH | 0.05211 | 0.05098 | 0.05437 | 69.6 | 0.31 |
+| FILUSDT | 58 | WATCH | 0.4328 | 0.4273 | 0.4438 | 56.6 | 1.3 |
+| ANTBUSDT | 50 | AVOID | - | - | - | 49.7 | 0.05 |
+| SOXSBUSDT | 50 | AVOID | - | - | - | 70.0 | 0.43 |
+| EDENUSDT | 50 | AVOID | - | - | - | 63.7 | 0.65 |
+| DIAUSDT | 50 | AVOID | - | - | - | 59.3 | 0.33 |
+| ASTERUSDT | 50 | AVOID | - | - | - | 54.5 | 1.09 |
+| CHIPUSDT | 50 | AVOID | - | - | - | 50.4 | 0.06 |
+| ATUSDT | 50 | AVOID | - | - | - | 75.0 | 1.95 |
+| BIGTIMEUSDT | 48 | AVOID | - | - | - | 63.3 | 1.35 |
+| FDUSDUSDT | 45 | AVOID | - | - | - | 70.6 | 0.24 |
+| ALGOUSDT | 45 | AVOID | - | - | - | 43.5 | 0.51 |
+| BARDUSDT | 45 | AVOID | - | - | - | 78.9 | 0.33 |
+| BANANAUSDT | 45 | AVOID | - | - | - | 73.8 | 0.99 |
+| FOGOUSDT | 45 | AVOID | - | - | - | 71.4 | 0.98 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
