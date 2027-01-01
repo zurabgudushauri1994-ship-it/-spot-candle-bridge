@@ -1,29 +1,29 @@
 # Bybit Spot Radar 100
-Updated UTC: 2026-12-31T21:02:00.404271+00:00
+Updated UTC: 2027-01-01T01:52:50.323724+00:00
 Status: ok | Source: binance_spot | analyzed: 99/100
 
 | Pair | Score | State | Entry ref | Stop ref | TP ref | RSI | RVOL |
 |---|---:|---|---:|---:|---:|---:|---:|
-| RLUSDUSDT | 85 | WATCH | 1.0013 | 1.001 | 1.0019 | 60.0 | 0.0 |
-| HYPEUSDT | 70 | WATCH | 71.25 | 69.34 | 75.07 | 78.1 | 0.12 |
-| TSLABUSDT | 65 | WATCH | 390.07 | 384.05 | 402.11 | 55.2 | 2.91 |
-| BANANAUSDT | 60 | WATCH | 4.166 | 3.85 | 4.798 | 56.4 | 0.76 |
-| USDCUSDT | 53 | AVOID | - | - | - | 72.7 | 1.25 |
-| MINAUSDT | 53 | AVOID | - | - | - | 50.6 | 1.3 |
-| TRXUSDT | 50 | AVOID | - | - | - | 56.2 | 0.43 |
-| SPCXBUSDT | 50 | AVOID | - | - | - | 73.5 | 3.33 |
-| FRAXUSDT | 50 | AVOID | - | - | - | 68.9 | 0.71 |
-| ZECUSDT | 45 | AVOID | - | - | - | 59.2 | 0.27 |
-| USD1USDT | 45 | AVOID | - | - | - | 72.5 | 0.43 |
-| PUMPUSDT | 45 | AVOID | - | - | - | 51.1 | 0.23 |
-| XUSDUSDT | 45 | AVOID | - | - | - | 75.0 | 0.1 |
-| CKBUSDT | 45 | AVOID | - | - | - | 49.3 | 0.18 |
-| SOMIUSDT | 45 | AVOID | - | - | - | 43.8 | 0.23 |
-| 币安人生USDT | 45 | AVOID | - | - | - | 85.2 | 0.17 |
-| UUSDT | 40 | AVOID | - | - | - | 57.1 | 2.64 |
-| NVDABUSDT | 40 | AVOID | - | - | - | 54.1 | 2.06 |
-| SOXLBUSDT | 40 | AVOID | - | - | - | 54.5 | 10.86 |
-| ANTBUSDT | 40 | AVOID | - | - | - | 62.8 | 1.84 |
+| TSLABUSDT | 68 | WATCH | 391.3 | 389.32 | 395.26 | 58.7 | 1.45 |
+| USDCUSDT | 60 | WATCH | 1.00113 | 1.0010314 | 1.0013271 | 40.0 | 2.02 |
+| USD1USDT | 60 | WATCH | 1.00019 | 1.0000807 | 1.0004086 | 37.8 | 2.46 |
+| CKBUSDT | 60 | WATCH | 0.001253 | 0.00122 | 0.001319 | 65.5 | 0.92 |
+| BANANAUSDT | 50 | AVOID | - | - | - | 47.0 | 1.56 |
+| C98USDT | 50 | AVOID | - | - | - | 58.5 | 0.48 |
+| SPCXBUSDT | 50 | AVOID | - | - | - | 51.7 | 0.28 |
+| BFUSDUSDT | 50 | AVOID | - | - | - | 50.0 | 0.42 |
+| MMTUSDT | 40 | AVOID | - | - | - | 49.0 | 0.16 |
+| STRKUSDT | 35 | AVOID | - | - | - | 50.1 | 0.84 |
+| ZAMAUSDT | 35 | AVOID | - | - | - | 69.2 | 0.75 |
+| PAXGUSDT | 35 | AVOID | - | - | - | 38.9 | 1.89 |
+| AMPUSDT | 35 | AVOID | - | - | - | 55.9 | 0.07 |
+| TSTUSDT | 35 | AVOID | - | - | - | 53.2 | 0.07 |
+| FILUSDT | 35 | AVOID | - | - | - | 40.2 | 2.18 |
+| ZKPUSDT | 35 | AVOID | - | - | - | 62.5 | 0.35 |
+| WLDUSDT | 25 | AVOID | - | - | - | 74.4 | 1.68 |
+| SOXLBUSDT | 25 | AVOID | - | - | - | 53.2 | 0.08 |
+| UNIUSDT | 25 | AVOID | - | - | - | 30.1 | 1.74 |
+| FDUSDUSDT | 25 | AVOID | - | - | - | 52.4 | 0.31 |
 
 Do not treat historical close references as executable live quotes. Confirm spread, freshness, and risk.
 
